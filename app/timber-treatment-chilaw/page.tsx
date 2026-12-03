@@ -10,7 +10,7 @@ const BASE = 'https://www.stxaviertimber.com';
 export const metadata: Metadata = {
   title: 'Timber Treatment Chilaw & Puttalam',
   description:
-    'Kiln drying, VPI and ISPM 15 heat treatment 40 minutes south of Chilaw on the coastal road. Serving Chilaw and Puttalam. IPPC registered. Est. 1955.',
+    'Kiln drying and VPI treatment 40 minutes south of Chilaw on the coastal road. Serving Chilaw and Puttalam. Est. 1955.',
   keywords: [
     'timber treatment Chilaw',
     'kiln drying Chilaw',
@@ -19,7 +19,6 @@ export const metadata: Metadata = {
     'wood treatment Chilaw',
     'timber treatment Wennappuwa',
     'timber treatment Marawila',
-    'ISPM 15 Chilaw',
     'coconut timber treatment Puttalam',
   ],
   alternates: { canonical: `${BASE}/timber-treatment-chilaw` },
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
     ...OG_BASE,
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'St. Xavier Timber — Kiln Drying & VPI Treatment Sri Lanka' }],
     title: 'Timber Treatment Chilaw & Puttalam | St. Xavier Timber',
-    description: 'Kiln drying, VPI and ISPM 15 heat treatment 40 minutes south of Chilaw on the coastal road. Serving Chilaw and Puttalam. IPPC registered. Est. 1955.',
+    description: 'Kiln drying and VPI treatment 40 minutes south of Chilaw on the coastal road. Serving Chilaw and Puttalam. Est. 1955.',
     url: `${BASE}/timber-treatment-chilaw`,
   },
 };
@@ -37,9 +36,9 @@ const localSchema = {
   '@type': 'Service',
   '@id': `${BASE}/timber-treatment-chilaw#service`,
   name: 'Chilaw & Puttalam Timber Treatment',
-  description: 'Industrial timber treatment serving Chilaw, Puttalam, and the coconut triangle. Kiln drying, vacuum pressure impregnation (VPI), and ISPM 15 heat treatment. Located in Daluwakotuwa, Kochchikade — directly on the Colombo–Chilaw coastal road.',
+  description: 'Industrial timber treatment serving Chilaw, Puttalam, and the coconut triangle. Kiln drying and vacuum pressure impregnation (VPI). Located in Daluwakotuwa, Kochchikade — directly on the Colombo–Chilaw coastal road.',
   url: `${BASE}/timber-treatment-chilaw`,
-  serviceType: 'Timber treatment: kiln drying, vacuum pressure impregnation (VPI), ISPM 15 heat treatment',
+  serviceType: 'Timber treatment: kiln drying and vacuum pressure impregnation (VPI)',
   provider: { '@id': BASE },
   areaServed: [
     { '@type': 'City', name: 'Chilaw' },
@@ -55,7 +54,6 @@ const localSchema = {
     itemListElement: [
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Kiln Drying', description: 'Industrial automated kiln drying to 12–15% moisture content. Serving Chilaw and Puttalam district builders, furniture makers, and coconut timber processors.' } },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Vacuum Pressure Impregnation (VPI)', description: 'Deep-penetration borate preservative treatment at 10 bar. 10-year pest warranty. Essential for coastal humidity conditions.' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'ISPM 15 Heat Treatment', description: 'IPPC registered heat treatment for export wooden packaging. Serving Puttalam district exporters.' } },
     ],
   },
 };
@@ -83,18 +81,6 @@ const SERVICES = [
       'Protects against termites, borers, and fungal decay',
       '10-year warranty against pest contamination',
       'Safe, non-toxic — no heavy metals, arsenic, or solvents',
-    ],
-  },
-  {
-    tag: 'Service 3',
-    name: 'ISPM 15 Heat Treatment',
-    headline: 'IPPC registered export compliance',
-    desc: 'Exporters in the coconut triangle shipping desiccated coconut, produce, and seafood need ISPM 15 certified wooden packaging to clear destination ports. We are IPPC registered with the National Plant Quarantine Service and issue the IPPC mark and treatment certificate on every certified batch.',
-    details: [
-      'IPPC registered — compliant with international phytosanitary standards',
-      'Core heated to 56°C for a minimum of 30 minutes',
-      'Accepted in 180+ countries for international export',
-      'Treatment certificate issued per shipment',
     ],
   },
 ];
@@ -133,10 +119,10 @@ export default function ChilawPage() {
           </h1>
           <p className={styles.heroSub}>
             40 minutes from Chilaw straight down the coastal road. Kiln drying, VPI treatment,
-            and ISPM 15 heat treatment. IPPC registered. Est. 1955.
+           . Est. 1955.
           </p>
           <div className={styles.heroBadges}>
-            {['40 min from Chilaw', 'IPPC Registered', 'Est. 1955', 'Island-wide Delivery'].map((b) => (
+            {['40 min from Chilaw', 'Est. 1955', 'Island-wide Delivery'].map((b) => (
               <span key={b} className={styles.badge}>{b}</span>
             ))}
           </div>

@@ -10,16 +10,14 @@ const BASE = 'https://www.stxaviertimber.com';
 export const metadata: Metadata = {
   title: 'Timber Treatment Gampaha',
   description:
-    'Kiln drying, VPI and ISPM 15 heat treatment for Gampaha district, 30–40 minutes from our Kochchikade facility. IPPC registered. Est. 1955.',
+    'Kiln drying and VPI treatment for Gampaha district, 30–40 minutes from our Kochchikade facility. Est. 1955.',
   keywords: [
     'timber treatment Gampaha',
     'kiln drying Gampaha',
     'VPI treatment Gampaha',
-    'ISPM 15 Gampaha',
     'wood treatment Gampaha',
     'timber drying Gampaha Sri Lanka',
     'vacuum pressure impregnation Gampaha',
-    'IPPC registered Gampaha',
     'timber treatment near Gampaha',
     'Ja-Ela timber treatment',
     'Wattala timber treatment',
@@ -29,7 +27,7 @@ export const metadata: Metadata = {
     ...OG_BASE,
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'St. Xavier Timber — Kiln Drying & VPI Treatment Sri Lanka' }],
     title: 'Timber Treatment Gampaha | St. Xavier Timber',
-    description: 'Kiln drying, VPI and ISPM 15 heat treatment for Gampaha district, 30–40 minutes from our Kochchikade facility. IPPC registered. Est. 1955.',
+    description: 'Kiln drying and VPI treatment for Gampaha district, 30–40 minutes from our Kochchikade facility. Est. 1955.',
     url: `${BASE}/timber-treatment-gampaha`,
   },
 };
@@ -39,9 +37,9 @@ const localSchema = {
   '@type': 'Service',
   '@id': `${BASE}/timber-treatment-gampaha#service`,
   name: 'Gampaha Timber Treatment',
-  description: 'Industrial timber treatment facility serving Gampaha district. Kiln drying, vacuum pressure impregnation (VPI), and ISPM 15 heat treatment. Located in Daluwakotuwa, Kochchikade — easily accessible from Gampaha via the Colombo–Negombo road.',
+  description: 'Industrial timber treatment facility serving Gampaha district. Kiln drying and vacuum pressure impregnation (VPI). Located in Daluwakotuwa, Kochchikade — easily accessible from Gampaha via the Colombo–Negombo road.',
   url: `${BASE}/timber-treatment-gampaha`,
-  serviceType: 'Timber treatment: kiln drying, vacuum pressure impregnation (VPI), ISPM 15 heat treatment',
+  serviceType: 'Timber treatment: kiln drying and vacuum pressure impregnation (VPI)',
   provider: { '@id': BASE },
   areaServed: [
     { '@type': 'City', name: 'Gampaha' },
@@ -57,7 +55,6 @@ const localSchema = {
     itemListElement: [
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Kiln Drying', description: 'Industrial automated kiln drying to 12–15% moisture content. Serving Gampaha district construction companies, furniture workshops, and exporters.' } },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Vacuum Pressure Impregnation (VPI)', description: 'Deep-penetration borate preservative treatment at 10 bar for pest and fungal protection. 10-year warranty. Serving Gampaha district.' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'ISPM 15 Heat Treatment', description: 'IPPC registered heat treatment for wooden packaging destined for international export. Serving Gampaha-based exporters.' } },
     ],
   },
 };
@@ -87,28 +84,12 @@ const SERVICES = [
       'Safe, non-toxic — no heavy metals, arsenic, or solvents',
     ],
   },
-  {
-    tag: 'Service 3',
-    name: 'ISPM 15 Heat Treatment',
-    headline: 'IPPC registered export compliance',
-    desc: 'Wooden packaging and crates used in international trade must carry the ISPM 15 certification mark. We are IPPC registered with the National Plant Quarantine Service and issue the required IPPC mark per certified load. Gampaha\'s free trade zone and export-oriented businesses regularly use our ISPM 15 service to meet destination country phytosanitary requirements.',
-    details: [
-      'IPPC registered — compliant with international phytosanitary standards',
-      'Core heated to 56°C for a minimum of 30 minutes',
-      'Accepted in 180+ countries for international export',
-      'Treatment certificate issued per shipment',
-    ],
-  },
 ];
 
 const FAQS = [
   {
     q: 'How far is St. Xavier Timber from Gampaha?',
     a: 'Our facility is at 1088, Colombo Road, Daluwakotuwa, Kochchikade — approximately 30–40 minutes from Gampaha town via the Colombo–Negombo road through Ja-Ela and Wattala. The route is straightforward along a single main road.',
-  },
-  {
-    q: 'Do you serve the Gampaha industrial zone and export businesses?',
-    a: 'Yes. We regularly treat timber and wooden packaging for Gampaha-based exporters, manufacturers, and construction businesses. Our ISPM 15 service is widely used by companies in the Gampaha district who export goods requiring certified wooden packaging.',
   },
   {
     q: 'Do you deliver treated timber to Gampaha?',
@@ -135,11 +116,11 @@ export default function GampahaPage() {
             <em>for Gampaha</em>
           </h1>
           <p className={styles.heroSub}>
-            Industrial kiln drying, VPI treatment, and ISPM 15 heat treatment — accessible from Gampaha via the Colombo–Negombo road.
-            IPPC registered. Est. 1955. Island-wide delivery available.
+            Industrial kiln drying and VPI treatment — accessible from Gampaha via the Colombo–Negombo road.
+            Est. 1955. Island-wide delivery available.
           </p>
           <div className={styles.heroBadges}>
-            {['Gampaha District', 'IPPC Registered', 'Est. 1955', 'Island-wide Delivery'].map((b) => (
+            {['Gampaha District', 'Est. 1955', 'Island-wide Delivery'].map((b) => (
               <span key={b} className={styles.badge}>{b}</span>
             ))}
           </div>

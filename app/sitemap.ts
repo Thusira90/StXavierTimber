@@ -96,12 +96,6 @@ const staticRoutes: MetadataRoute.Sitemap = [
     priority: 0.9,
   },
   {
-    url: `${BASE}/services/ispm-15-heat-treatment`,
-    lastModified: new Date('2026-11-16'),
-    changeFrequency: 'monthly',
-    priority: 0.9,
-  },
-  {
     url: `${BASE}/warranty`,
     lastModified: new Date('2026-11-16'),
     changeFrequency: 'yearly',

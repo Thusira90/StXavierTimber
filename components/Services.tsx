@@ -13,7 +13,6 @@ const services = [
     features: [
       'Fully automated kiln with advanced temper control',
       'Target moisture content 12–15% for all species',
-      'ISPM 15 heat treatment compliant for export',
       'Minimal cracking or distortion post-drying',
     ],
   },
@@ -82,11 +81,6 @@ export default function Services() {
             </div>
           ))}
         </div>
-
-        <p className={styles.sub} style={{ marginTop: 32, textAlign: 'center' }}>
-          Exporting? We also heat-treat packaging timber, crates and dunnage to ISPM 15.{' '}
-          <Link href="/services/ispm-15-heat-treatment" className={styles.cardLink}>ISPM 15 heat treatment →</Link>
-        </p>
       </div>
     </section>
   );

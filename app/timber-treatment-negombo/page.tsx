@@ -8,18 +8,16 @@ import styles from './negombo.module.css';
 const BASE = 'https://www.stxaviertimber.com';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Timber Treatment in Negombo | Kiln Drying, VPI & ISPM 15' },
+  title: { absolute: 'Timber Treatment in Negombo | Kiln Drying & VPI' },
   description:
-    'Industrial kiln drying, VPI, and ISPM 15 heat treatment — 5 minutes from Negombo in Daluwakotuwa. IPPC registered. Est. 1955.',
+    'Industrial kiln drying and VPI treatment — 5 minutes from Negombo in Daluwakotuwa. Est. 1955.',
   keywords: [
     'timber treatment Negombo',
     'kiln drying Negombo',
     'VPI treatment Negombo',
-    'ISPM 15 Negombo',
     'wood treatment Negombo',
     'timber drying Negombo Sri Lanka',
     'vacuum pressure impregnation Negombo',
-    'IPPC registered Negombo',
     'Daluwakotuwa timber treatment',
     'Kochchikade kiln drying',
     'timber treatment near Negombo',
@@ -29,7 +27,7 @@ export const metadata: Metadata = {
     ...OG_BASE,
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'St. Xavier Timber — Kiln Drying & VPI Treatment Sri Lanka' }],
     title: 'Timber Treatment Negombo | St. Xavier Timber',
-    description: 'Industrial kiln drying, VPI, and ISPM 15 heat treatment — 5 minutes from Negombo in Daluwakotuwa. IPPC registered. Est. 1955.',
+    description: 'Industrial kiln drying and VPI treatment — 5 minutes from Negombo in Daluwakotuwa. Est. 1955.',
     url: `${BASE}/timber-treatment-negombo`,
   },
 };
@@ -39,9 +37,9 @@ const localSchema = {
   '@type': 'Service',
   '@id': `${BASE}/timber-treatment-negombo#service`,
   name: 'Negombo Timber Treatment',
-  description: 'Industrial timber treatment facility serving Negombo and surrounding areas. Kiln drying, vacuum pressure impregnation (VPI), and ISPM 15 heat treatment. Located in Daluwakotuwa, Kochchikade — 5 minutes from Negombo town.',
+  description: 'Industrial timber treatment facility serving Negombo and surrounding areas. Kiln drying and vacuum pressure impregnation (VPI). Located in Daluwakotuwa, Kochchikade — 5 minutes from Negombo town.',
   url: `${BASE}/timber-treatment-negombo`,
-  serviceType: 'Timber treatment: kiln drying, vacuum pressure impregnation (VPI), ISPM 15 heat treatment',
+  serviceType: 'Timber treatment: kiln drying and vacuum pressure impregnation (VPI)',
   provider: { '@id': BASE },
   areaServed: [
     { '@type': 'City', name: 'Negombo' },
@@ -56,7 +54,6 @@ const localSchema = {
     itemListElement: [
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Kiln Drying', description: 'Industrial automated kiln drying to 12–15% moisture content for construction, furniture, and export timber. Serving Negombo and surrounding areas.' } },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Vacuum Pressure Impregnation (VPI)', description: 'Deep-penetration borate preservative treatment at 10 bar for pest and fungal protection. 10-year warranty. Serving Negombo.' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'ISPM 15 Heat Treatment', description: 'IPPC registered heat treatment for wooden packaging destined for international export. Serving Negombo exporters.' } },
     ],
   },
 };
@@ -84,18 +81,6 @@ const SERVICES = [
       'Protects against termites, borers, and fungal decay',
       '10-year warranty against pest contamination',
       'Safe, non-toxic — no heavy metals, arsenic, or solvents',
-    ],
-  },
-  {
-    tag: 'Service 3',
-    name: 'ISPM 15 Heat Treatment',
-    headline: 'IPPC registered export compliance',
-    desc: 'All wooden packaging, crates, and dunnage used in international trade must be ISPM 15 certified. Without it, shipments can be held, fumigated at the exporter\'s cost, or rejected at the destination port. We are IPPC registered with the National Plant Quarantine Service of Sri Lanka and issue the required IPPC mark on every certified load — critical for Negombo\'s active export community.',
-    details: [
-      'IPPC registered — compliant with international phytosanitary standards',
-      'Core heated to 56°C for a minimum of 30 minutes',
-      'Accepted in 180+ countries for international export',
-      'Treatment certificate issued per shipment',
     ],
   },
 ];
@@ -135,10 +120,10 @@ export default function NegomboPage() {
           </h1>
           <p className={styles.heroSub}>
             St. Xavier Timber is located in Daluwakotuwa, Kochchikade — 5 minutes from Negombo town.
-            Industrial kiln drying, VPI treatment, and ISPM 15 heat treatment. Est. 1955. IPPC registered.
+            Industrial kiln drying and VPI treatment. Est. 1955.
           </p>
           <div className={styles.heroBadges}>
-            {['5 min from Negombo', 'IPPC Registered', 'Est. 1955', 'Island-wide Delivery'].map((b) => (
+            {['5 min from Negombo', 'Est. 1955', 'Island-wide Delivery'].map((b) => (
               <span key={b} className={styles.badge}>{b}</span>
             ))}
           </div>

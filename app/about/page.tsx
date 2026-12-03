@@ -9,7 +9,7 @@ import { OG_BASE } from '@/lib/seo';
 export const metadata: Metadata = {
   title: { absolute: 'About St. Xavier Timber | Timber Treatment Since 1955' },
   description:
-    'Family-owned since 1955. IPPC registered kiln drying, VPI, and ISPM 15 heat treatment in Daluwakotuwa, Kochchikade — four generations of timber expertise.',
+    'Family-owned since 1955. Kiln drying and VPI treatment in Daluwakotuwa, Kochchikade — four generations of timber expertise.',
   alternates: { canonical: 'https://www.stxaviertimber.com/about' },
   openGraph: {
     ...OG_BASE,
@@ -97,8 +97,8 @@ const milestones: { year: string; title: string; desc: string; approx?: boolean 
   },
   {
     year: '2005',
-    title: 'ISPM 15 Certification Achieved',
-    desc: 'St. Xavier Timber achieved IPPC registration, allowing the company to provide certified ISPM 15 heat treatment for timber and wooden packaging destined for international export. This milestone opened the business to Sri Lanka\'s growing export logistics sector.',
+    title: 'IPPC Registration for Wood Packaging',
+    desc: 'The facility achieved IPPC registration for ISPM 15 heat treatment of wooden packaging for export. That registration has since passed to a separate company, and St. Xavier Timber now concentrates on kiln drying and VPI treatment.',
   },
   {
     year: '2015',
@@ -108,7 +108,7 @@ const milestones: { year: string; title: string; desc: string; approx?: boolean 
   {
     year: 'Today',
     title: 'Four Generations Strong',
-    desc: 'Now in its fourth generation of family ownership, St. Xavier Timber operates as one of Sri Lanka\'s leading timber treatment specialists. IPPC registered, ISPM 15 certified, and serving industries from construction to export logistics island-wide.',
+    desc: 'Now in its fourth generation of family ownership, St. Xavier Timber operates as one of Sri Lanka\'s leading timber treatment specialists. Serving industries from construction to furniture and joinery island-wide.',
   },
 ];
 
@@ -138,7 +138,7 @@ const values = [
       </svg>
     ),
     title: 'Compliance & Trust',
-    desc: 'IPPC registered and ISPM 15 certified. Our documentation is clean, our treatment records are accurate, and our customers can present them at any port in the world.',
+    desc: 'Every batch is recorded. Our documentation is clean, our treatment records are accurate, and our customers can present them to any buyer or engineer.',
   },
   {
     icon: (
@@ -170,7 +170,7 @@ export default function AboutPage() {
             to quality.
           </p>
           <div className={styles.heroBadges}>
-            {['Est. 1955', 'Four Generations', 'IPPC Registered', 'ISPM 15 Certified'].map((b) => (
+            {['Est. 1955', 'Four Generations'].map((b) => (
               <span key={b} className={styles.badge}>{b}</span>
             ))}
           </div>
@@ -193,9 +193,8 @@ export default function AboutPage() {
             <p className={styles.body}>
               Today we operate an industrial-scale kiln drying facility alongside a Vacuum Pressure
               Impregnation (VPI) chamber — two treatments that complement each other and form the
-              backbone of our service offering. We are IPPC registered and ISPM 15 certified,
-              enabling us to serve not only local industries but exporters shipping to markets
-              across the world.
+              backbone of our service offering, serving construction, furniture and joinery
+              customers island-wide.
             </p>
             <p className={styles.body}>
               What sets us apart is not just the machinery — it is the four generations of timber
@@ -208,7 +207,7 @@ export default function AboutPage() {
             {[
               { num: '70+', label: 'Years in operation' },
               { num: '4th', label: 'Generation family business' },
-              { num: '180+', label: 'Countries accepting our ISPM 15 certification' },
+              { num: '25', label: 'Districts served island-wide' },
               { num: '10 yr', label: 'Pest warranty on VPI treatment' },
             ].map((s) => (
               <div key={s.label} className={styles.introStat}>

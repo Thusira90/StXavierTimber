@@ -49,10 +49,9 @@ const steps = [
   {
     n: '04',
     title: 'Quality Check & Dispatch',
-    desc: 'Before any timber leaves the facility, a full moisture audit is completed and all documentation is prepared. ISPM 15 certified loads are marked and ready for export.',
+    desc: 'Before any timber leaves the facility, a full moisture audit is completed and all documentation is prepared.',
     details: [
       'Full moisture content audit recorded for every batch',
-      'IPPC mark applied to all export-bound timber (ISPM 15 compliant)',
       'Treatment records and certification documentation issued to customer',
       'Island-wide delivery coordinated to customer schedule',
       'Collection from our Daluwakotuwa facility also available',
@@ -140,18 +139,6 @@ const indIcons: Record<string, React.ReactNode> = {
 
 const industries = [
   {
-    icon: '📦',
-    name: 'Wooden Packaging & Export',
-    sub: 'ISPM 15 heat treatment for international shipments',
-    desc: 'Wooden packaging, crates, and dunnage crossing international borders must meet ISPM 15 phytosanitary standards. We provide IPPC-registered heat treatment and issue the documentation required for customs clearance in any destination country.',
-    details: [
-      'IPPC mark applied to every certified treated load',
-      'Full treatment records issued for customs documentation',
-      'Fast turnaround to keep export schedules on track',
-      'High-volume batch capacity for regular export runs',
-    ],
-  },
-  {
     icon: '🏗️',
     name: 'Construction Companies',
     sub: 'Structural beams, roof timber, lumber',
@@ -193,8 +180,7 @@ const industries = [
     sub: 'Industrial crating treatment',
     desc: 'Industrial crates and wooden packaging used in machinery, engineering, and heavy goods export must meet treatment requirements. We handle high-volume crating timber with full compliance documentation.',
     details: [
-      'Heat treatment and VPI options for crating timber',
-      'ISPM 15 certification for internationally shipped crates',
+      'Kiln drying and VPI options for crating timber',
       'Suitable for heavy machinery, equipment, and bulk goods packaging',
       'Bulk volume capacity with consistent batch quality',
     ],
@@ -215,9 +201,8 @@ const industries = [
     icon: '🚢',
     name: 'Agricultural Exporters',
     sub: 'Export-ready international shipments',
-    desc: 'Sri Lankan agricultural exporters using wooden packaging or pallets need treatment that meets the import requirements of their destination markets. We ensure every shipment is phytosanitarily compliant and export-ready.',
+    desc: 'Sri Lankan agricultural exporters using wooden packaging or pallets need dry, pest-resistant timber. We kiln-dry and VPI-treat packaging timber with full treatment records.',
     details: [
-      'ISPM 15 heat treatment accepted in over 180 countries',
       'Treatment documentation prepared for each export shipment',
       'Works with freight forwarders and shipping agents directly',
       'Rapid turnaround to align with shipping container schedules',
@@ -305,7 +290,6 @@ export function Species() {
 /* ── Testimonials ─────────────────────────────────────────── */
 const testimonials = [
   { quote: 'Consistent moisture levels batch after batch. Our furniture rejects dropped significantly after switching to St. Xavier for kiln drying.', company: 'Colombo Furniture Manufacturer', type: 'Furniture Industry' },
-  { quote: 'Reliable ISPM 15 treatment partner for our export operations. Never missed a shipment deadline in two years.', company: 'Western Province Export Company', type: 'Export / Logistics' },
   { quote: 'The VPI treatment has completely eliminated termite damage on our construction timber. The difference is remarkable.', company: 'Building Contractor, Gampaha', type: 'Construction' },
 ];
 
@@ -349,10 +333,6 @@ const faqs = [
   {
     q: 'Is the borate preservative safe for indoor use and for humans?',
     a: 'Yes. The borate preservative we use is one of the safest timber preservatives available. It contains no heavy metals, no arsenic, and no toxic solvents. It is widely used in residential construction, furniture, and children\'s play equipment. Treated timber is safe to handle, paint, and finish immediately after treatment.',
-  },
-  {
-    q: 'What is ISPM 15 / IPPC certification and why does my export shipment need it?',
-    a: 'ISPM 15 is a global standard that requires all wooden packaging material — pallets, crates, dunnage — used in international trade to be heat-treated or fumigated to eliminate pests and pathogens. Without ISPM 15 certification, your shipment can be held, fumigated at your cost, or rejected at the destination port. St. Xavier Timber is IPPC registered and issues the required certification marks on all treated material.',
   },
   {
     q: 'Where is St. Xavier Timber located and do you deliver island-wide?',
@@ -485,7 +465,6 @@ export function Contact() {
                 <option>Kiln Drying only</option>
                 <option>Vacuum Pressure Impregnation only</option>
                 <option>Both — Kiln + VPI</option>
-                <option>ISPM 15 Heat Treatment (export packaging timber)</option>
                 <option>Not sure — please advise</option>
               </select>
               <input name="phone" type="tel" inputMode="numeric" aria-label="Phone or WhatsApp number" placeholder="Phone or WhatsApp number" required className={styles.input} onKeyDown={(e) => { if (!/[\d\s\+\-\(\)]/.test(e.key) && !['Backspace','Delete','Tab','ArrowLeft','ArrowRight'].includes(e.key)) e.preventDefault(); }} />

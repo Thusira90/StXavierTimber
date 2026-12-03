@@ -10,13 +10,12 @@ const BASE = 'https://www.stxaviertimber.com';
 export const metadata: Metadata = {
   title: 'Timber Treatment Galle',
   description:
-    'Kiln drying, VPI, and ISPM 15 heat treatment with delivery to Galle and the Southern Province. IPPC registered. Est. 1955.',
+    'Kiln drying and VPI treatment with delivery to Galle and the Southern Province. Est. 1955.',
   keywords: [
     'timber treatment Galle',
     'kiln drying Galle',
     'VPI treatment Galle',
     'wood treatment Galle',
-    'ISPM 15 Galle',
     'timber treatment Southern Province',
     'timber treatment Matara',
     'villa construction timber Galle',
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
     ...OG_BASE,
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'St. Xavier Timber — Kiln Drying & VPI Treatment Sri Lanka' }],
     title: 'Timber Treatment Galle | St. Xavier Timber',
-    description: 'Kiln drying, VPI, and ISPM 15 heat treatment with delivery to Galle and the Southern Province. IPPC registered. Est. 1955.',
+    description: 'Kiln drying and VPI treatment with delivery to Galle and the Southern Province. Est. 1955.',
     url: `${BASE}/timber-treatment-galle`,
   },
 };
@@ -37,9 +36,9 @@ const localSchema = {
   '@type': 'Service',
   '@id': `${BASE}/timber-treatment-galle#service`,
   name: 'Galle & Southern Province Timber Treatment',
-  description: 'Industrial timber treatment with island-wide delivery to Galle and the Southern Province. Kiln drying, vacuum pressure impregnation (VPI), and ISPM 15 heat treatment. Located in Daluwakotuwa, Kochchikade.',
+  description: 'Industrial timber treatment with island-wide delivery to Galle and the Southern Province. Kiln drying and vacuum pressure impregnation (VPI). Located in Daluwakotuwa, Kochchikade.',
   url: `${BASE}/timber-treatment-galle`,
-  serviceType: 'Timber treatment: kiln drying, vacuum pressure impregnation (VPI), ISPM 15 heat treatment',
+  serviceType: 'Timber treatment: kiln drying and vacuum pressure impregnation (VPI)',
   provider: { '@id': BASE },
   areaServed: [
     { '@type': 'City', name: 'Galle' },
@@ -55,7 +54,6 @@ const localSchema = {
     itemListElement: [
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Kiln Drying', description: 'Industrial automated kiln drying to 12–15% moisture content. Serving Galle hotels, villa projects, and furniture makers with delivery via the Southern Expressway.' } },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Vacuum Pressure Impregnation (VPI)', description: 'Deep-penetration borate preservative treatment at 10 bar. 10-year pest warranty. Essential for south coast humidity and salt air conditions.' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'ISPM 15 Heat Treatment', description: 'IPPC registered heat treatment for export wooden packaging. Serving Southern Province exporters.' } },
     ],
   },
 };
@@ -83,18 +81,6 @@ const SERVICES = [
       'Protects against termites, borers, and fungal decay',
       '10-year warranty against pest contamination',
       'Safe, non-toxic — no heavy metals, arsenic, or solvents',
-    ],
-  },
-  {
-    tag: 'Service 3',
-    name: 'ISPM 15 Heat Treatment',
-    headline: 'IPPC registered export compliance',
-    desc: 'Southern Province exporters — from cinnamon and tea to furniture and handicrafts — need ISPM 15 certified wooden packaging to clear destination ports without holds or rejection. We are IPPC registered with the National Plant Quarantine Service and issue the IPPC mark and treatment certificate on every certified batch.',
-    details: [
-      'IPPC registered — compliant with international phytosanitary standards',
-      'Core heated to 56°C for a minimum of 30 minutes',
-      'Accepted in 180+ countries for international export',
-      'Treatment certificate issued per shipment',
     ],
   },
 ];
@@ -132,11 +118,11 @@ export default function GallePage() {
             <em>for Galle</em>
           </h1>
           <p className={styles.heroSub}>
-            Kiln drying, VPI treatment, and ISPM 15 heat treatment with same-day delivery to the south coast
-            via the Southern Expressway. IPPC registered. Est. 1955.
+            Kiln drying and VPI treatment with same-day delivery to the south coast
+            via the Southern Expressway. Est. 1955.
           </p>
           <div className={styles.heroBadges}>
-            {['Southern Province', 'IPPC Registered', 'Est. 1955', 'Island-wide Delivery'].map((b) => (
+            {['Southern Province', 'Est. 1955', 'Island-wide Delivery'].map((b) => (
               <span key={b} className={styles.badge}>{b}</span>
             ))}
           </div>
