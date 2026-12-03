@@ -36,7 +36,7 @@ function getDryingDays(thicknessIn: number, dryFactor: number): [number, number]
 
 function getTreatment(useCase: string, vpiRecommended: boolean) {
   if (useCase === 'export-packaging') {
-    return { label: 'ISPM 15 Heat Treatment', kiln: false, vpi: false, ispm: true, note: 'Required for all wooden packaging crossing international borders. We are IPPC registered and issue the IPPC certification mark.' };
+    return { label: 'Kiln Drying', kiln: true, vpi: false, ispm: false, note: 'Kiln drying reduces weight and improves stability for packaging timber. Export wooden packaging also needs ISPM 15 heat treatment at an NPQS-registered facility, which St. Xavier Timber does not provide.' };
   }
   if (useCase === 'furniture' || useCase === 'doors-windows') {
     return { label: 'Kiln Drying + VPI Treatment', kiln: true, vpi: true, ispm: false, note: vpiRecommended ? 'Strongly recommended — this species is pest-prone. VPI protects the core; kiln drying ensures dimensional stability.' : 'Recommended combination — kiln drying delivers stable 12–15% MC; VPI adds long-term pest protection.' };

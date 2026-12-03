@@ -10,16 +10,14 @@ const BASE = 'https://www.stxaviertimber.com';
 export const metadata: Metadata = {
   title: 'Timber Treatment Colombo',
   description:
-    'Industrial kiln drying, VPI, and ISPM 15 heat treatment serving Colombo. IPPC registered. Est. 1955. Island-wide delivery.',
+    'Industrial kiln drying and VPI treatment serving Colombo. Est. 1955. Island-wide delivery.',
   keywords: [
     'timber treatment Colombo',
     'kiln drying Colombo',
     'VPI treatment Colombo',
-    'ISPM 15 Colombo',
     'wood treatment Colombo',
     'timber drying Colombo Sri Lanka',
     'vacuum pressure impregnation Colombo',
-    'IPPC registered Colombo',
     'timber treatment near Colombo',
     'wood preservation Colombo',
     'construction timber Colombo',
@@ -29,7 +27,7 @@ export const metadata: Metadata = {
     ...OG_BASE,
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'St. Xavier Timber — Kiln Drying & VPI Treatment Sri Lanka' }],
     title: 'Timber Treatment Colombo | St. Xavier Timber',
-    description: 'Industrial kiln drying, VPI, and ISPM 15 heat treatment serving Colombo. IPPC registered. Est. 1955. Island-wide delivery.',
+    description: 'Industrial kiln drying and VPI treatment serving Colombo. Est. 1955. Island-wide delivery.',
     url: `${BASE}/timber-treatment-colombo`,
   },
 };
@@ -39,9 +37,9 @@ const localSchema = {
   '@type': 'Service',
   '@id': `${BASE}/timber-treatment-colombo#service`,
   name: 'Colombo Timber Treatment',
-  description: 'Industrial timber treatment facility serving Colombo and the Western Province. Kiln drying, vacuum pressure impregnation (VPI), and ISPM 15 heat treatment. Located in Daluwakotuwa, Kochchikade — 45 minutes from Colombo city. Island-wide delivery available.',
+  description: 'Industrial timber treatment facility serving Colombo and the Western Province. Kiln drying and vacuum pressure impregnation (VPI). Located in Daluwakotuwa, Kochchikade — 45 minutes from Colombo city. Island-wide delivery available.',
   url: `${BASE}/timber-treatment-colombo`,
-  serviceType: 'Timber treatment: kiln drying, vacuum pressure impregnation (VPI), ISPM 15 heat treatment',
+  serviceType: 'Timber treatment: kiln drying and vacuum pressure impregnation (VPI)',
   provider: { '@id': BASE },
   areaServed: [
     { '@type': 'City', name: 'Colombo' },
@@ -57,7 +55,6 @@ const localSchema = {
     itemListElement: [
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Kiln Drying', description: 'Industrial automated kiln drying to 12–15% moisture content. Serving Colombo construction companies, furniture manufacturers, and exporters.' } },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Vacuum Pressure Impregnation (VPI)', description: 'Deep-penetration borate preservative treatment at 10 bar for pest and fungal protection. 10-year warranty. Serving Colombo.' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'ISPM 15 Heat Treatment', description: 'IPPC registered heat treatment for wooden packaging destined for international export. Serving Colombo port exporters.' } },
     ],
   },
 };
@@ -87,18 +84,6 @@ const SERVICES = [
       'Safe, non-toxic — no heavy metals, arsenic, or solvents',
     ],
   },
-  {
-    tag: 'Service 3',
-    name: 'ISPM 15 Heat Treatment',
-    headline: 'IPPC registered export compliance',
-    desc: 'All wooden packaging, crates, and dunnage in international trade must be ISPM 15 certified. Without it, shipments can be held or rejected at destination ports. We are IPPC registered with the National Plant Quarantine Service and issue the required IPPC mark — essential for Colombo\'s exporting businesses shipping through the Port of Colombo.',
-    details: [
-      'IPPC registered — compliant with international phytosanitary standards',
-      'Core heated to 56°C for a minimum of 30 minutes',
-      'Accepted in 180+ countries for international export',
-      'Treatment certificate issued per shipment',
-    ],
-  },
 ];
 
 const FAQS = [
@@ -109,10 +94,6 @@ const FAQS = [
   {
     q: 'Do you deliver treated timber to Colombo?',
     a: 'Yes. We deliver treated timber directly to Colombo construction sites, furniture workshops, warehouses, and export depots across the Western Province. Delivery is arranged at the time of quoting.',
-  },
-  {
-    q: 'Is ISPM 15 treatment available for Colombo port exporters?',
-    a: 'Yes. We are IPPC registered and issue the official IPPC phytosanitary mark on all certified wooden packaging. Our certificates are accepted by Port of Colombo customs and at destination ports in 180+ countries. We regularly serve Colombo-based exporters.',
   },
   {
     q: 'How do I get a quote?',
@@ -135,11 +116,11 @@ export default function ColomboPage() {
             <em>for Colombo</em>
           </h1>
           <p className={styles.heroSub}>
-            Sri Lanka's most experienced timber treatment facility — IPPC registered, ISPM 15 certified, Est. 1955.
-            Kiln drying, VPI treatment, and ISPM 15 heat treatment with island-wide delivery to Colombo.
+            Sri Lanka's most experienced timber treatment facility — Est. 1955.
+            Kiln drying and VPI treatment with island-wide delivery to Colombo.
           </p>
           <div className={styles.heroBadges}>
-            {['Island-wide Delivery', 'IPPC Registered', 'Est. 1955', 'ISPM 15 Certified'].map((b) => (
+            {['Island-wide Delivery', 'Est. 1955'].map((b) => (
               <span key={b} className={styles.badge}>{b}</span>
             ))}
           </div>

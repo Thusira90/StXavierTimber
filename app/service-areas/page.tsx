@@ -10,7 +10,7 @@ const BASE = 'https://www.stxaviertimber.com';
 export const metadata: Metadata = {
   title: { absolute: 'Service Areas | Island-wide Timber Treatment' },
   description:
-    'Kiln drying, VPI, and ISPM 15 heat treatment across Sri Lanka. Island-wide delivery from our Kochchikade facility. Find your area.',
+    'Kiln drying and VPI treatment across Sri Lanka. Island-wide delivery from our Kochchikade facility. Find your area.',
   keywords: [
     'timber treatment Sri Lanka',
     'island-wide timber treatment',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     ...OG_BASE,
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'St. Xavier Timber — Kiln Drying & VPI Treatment Sri Lanka' }],
     title: 'Service Areas | St. Xavier Timber',
-    description: 'Island-wide kiln drying, VPI, and ISPM 15 heat treatment. Find your area.',
+    description: 'Island-wide kiln drying and VPI treatment. Find your area.',
     url: `${BASE}/service-areas`,
   },
 };
@@ -78,9 +78,9 @@ const serviceAreaSchema = {
   '@type': 'Service',
   '@id': `${BASE}/service-areas#service`,
   name: 'Island-wide Timber Treatment',
-  description: 'Island-wide timber treatment services: kiln drying, vacuum pressure impregnation (VPI), and ISPM 15 heat treatment. Based in Daluwakotuwa, Kochchikade with delivery across Sri Lanka.',
+  description: 'Island-wide timber treatment services: kiln drying and vacuum pressure impregnation (VPI). Based in Daluwakotuwa, Kochchikade with delivery across Sri Lanka.',
   url: `${BASE}/service-areas`,
-  serviceType: 'Timber treatment: kiln drying, vacuum pressure impregnation (VPI), ISPM 15 heat treatment',
+  serviceType: 'Timber treatment: kiln drying and vacuum pressure impregnation (VPI)',
   provider: { '@id': BASE },
   areaServed: { '@type': 'Country', name: 'Sri Lanka' },
 };
@@ -100,10 +100,10 @@ export default function ServiceAreasPage() {
           </h1>
           <p className={styles.heroSub}>
             One facility, every district. Timber comes to us from across the island — by your transport or ours —
-            and returns kiln dried, VPI treated, or ISPM 15 certified, with records for every batch.
+            and returns kiln dried or VPI treated, with records for every batch.
           </p>
           <div className={styles.heroBadges}>
-            {['All 25 Districts', 'IPPC Registered', 'Est. 1955', 'Island-wide Delivery'].map((b) => (
+            {['All 25 Districts', 'Est. 1955', 'Island-wide Delivery'].map((b) => (
               <span key={b} className={styles.badge}>{b}</span>
             ))}
           </div>

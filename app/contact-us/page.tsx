@@ -10,13 +10,12 @@ const BASE = 'https://www.stxaviertimber.com';
 export const metadata: Metadata = {
   title: { absolute: 'Contact St. Xavier Timber | Timber Treatment Quote' },
   description:
-    'Kiln drying, VPI, and ISPM 15 heat treatment. Call 031 227 7752, WhatsApp 071 471 1417, or send your timber specs for a quote. Island-wide.',
+    'Kiln drying and VPI treatment. Call 031 227 7752, WhatsApp 071 471 1417, or send your timber specs for a quote. Island-wide.',
   keywords: [
     'contact St. Xavier Timber',
     'timber treatment quote Sri Lanka',
     'kiln drying quote',
     'VPI treatment quote',
-    'ISPM 15 quote Sri Lanka',
     'timber treatment contact Negombo',
   ],
   alternates: { canonical: `${BASE}/contact-us` },
@@ -35,7 +34,7 @@ const contactSchema = {
   '@id': `${BASE}/contact-us`,
   url: `${BASE}/contact-us`,
   name: 'Contact St. Xavier Timber',
-  description: 'Contact page for St. Xavier Timber — kiln drying, VPI, and ISPM 15 heat treatment in Sri Lanka.',
+  description: 'Contact page for St. Xavier Timber — kiln drying and VPI treatment in Sri Lanka.',
   mainEntity: {
     '@type': 'LocalBusiness',
     '@id': BASE,

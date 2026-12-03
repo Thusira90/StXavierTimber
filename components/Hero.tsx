@@ -16,10 +16,10 @@ export default function Hero() {
           </p>
           <p className={styles.body}>
             Industrial kiln drying and vacuum pressure impregnation for construction, manufacturing,
-            and export. IPPC registered. Island-wide delivery.
+            and export. Island-wide delivery.
           </p>
           <div className={styles.badges}>
-            {['Kiln Drying', 'Vacuum Pressure Impregnation', 'IPPC / ISPM 15'].map((b) => (
+            {['Kiln Drying', 'Vacuum Pressure Impregnation'].map((b) => (
               <span key={b} className={styles.badge}>{b}</span>
             ))}
           </div>
@@ -95,7 +95,7 @@ export default function Hero() {
           { num: '70+', label: 'Years in timber' },
           { num: '10 bar', label: 'VPI pressure' },
           { num: '12–15%', label: 'Target moisture' },
-          { num: 'ISPM 15', label: 'Export standard' },
+          { num: '10 yr', label: 'VPI pest warranty' },
         ].map((s) => (
           <div key={s.label} className={styles.stat}>
             <span className={styles.statNum}>{s.num}</span>

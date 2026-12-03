@@ -14,21 +14,19 @@ export const metadata: Metadata = {
     template: '%s | St. Xavier Timber',
   },
   description:
-    'Industrial timber treatment in Sri Lanka since 1955 — kiln drying, vacuum pressure impregnation (VPI), and ISPM 15 heat treatment. IPPC registered.',
+    'Industrial timber treatment in Sri Lanka since 1955 — kiln drying and vacuum pressure impregnation (VPI).',
   keywords: [
     'kiln drying Sri Lanka',
     'timber seasoning Sri Lanka',
     'wood seasoning Sri Lanka',
     'kiln seasoning timber',
     'wood treatment Sri Lanka',
-    'ISPM 15 heat treatment Sri Lanka',
     'vacuum pressure impregnation Sri Lanka',
     'timber preservation Sri Lanka',
     'wood impregnation Sri Lanka',
     'VPI treatment Sri Lanka',
     'boron treatment timber',
     'boron borax timber treatment',
-    'IPPC registered Sri Lanka',
     'St. Xavier Timber',
     'Daluwakotuwa timber',
     'Kochchikade timber',
@@ -46,13 +44,13 @@ export const metadata: Metadata = {
     ...OG_BASE,
     title: 'Timber Treatment Sri Lanka | Kiln Drying & VPI | St. Xavier Timber',
     description:
-      'Industrial kiln drying and VPI timber treatment. IPPC registered, ISPM 15 certified. Est. 1955. Serving construction, furniture, and export industries island-wide.',
+      'Industrial kiln drying and VPI timber treatment. Est. 1955. Serving construction, furniture, and export industries island-wide.',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Timber Treatment Sri Lanka | Kiln Drying & VPI | St. Xavier Timber',
     description:
-      'Industrial kiln drying and VPI timber treatment. IPPC registered, ISPM 15 certified. Est. 1955.',
+      'Industrial kiln drying and VPI timber treatment. Est. 1955.',
     images: [OG_IMAGE.url],
   },
   verification: {
@@ -79,7 +77,7 @@ const localBusinessSchema = {
   '@id': siteUrl,
   name: 'St. Xavier Timber',
   description:
-    'Industrial kiln drying and vacuum pressure impregnation (VPI) timber treatment services in Sri Lanka. IPPC registered and ISPM 15 certified. Est. 1955.',
+    'Industrial kiln drying and vacuum pressure impregnation (VPI) timber treatment services in Sri Lanka. Est. 1955.',
   url: siteUrl,
   logo: `${siteUrl}/logo.webp`,
   image: `${siteUrl}${OG_IMAGE.url}`,
@@ -89,7 +87,6 @@ const localBusinessSchema = {
     'timber seasoning',
     'vacuum pressure impregnation',
     'borate timber preservation',
-    'ISPM 15 heat treatment',
   ],
   telephone: ['+94312277752', '+94714711417', '+94769494944'],
   email: 'info@stxaviertimber.com',
@@ -136,16 +133,6 @@ const localBusinessSchema = {
           url: `${siteUrl}/services/vpi-boron-treatment`,
           description:
             'Deep-penetration 5% borate preservative treatment at 10 bar (145 PSI) for pest and fungal protection, with retention verified per species and dimension. 10-year warranty against pest contamination.',
-        },
-      },
-      {
-        '@type': 'Offer',
-        itemOffered: {
-          '@type': 'Service',
-          name: 'ISPM 15 Heat Treatment',
-          url: `${siteUrl}/services/ispm-15-heat-treatment`,
-          description:
-            'IPPC registered ISPM 15 heat treatment (56°C core for 30 minutes) of wooden packaging timber, crates and dunnage, with the IPPC mark and a per-batch treatment record.',
         },
       },
     ],

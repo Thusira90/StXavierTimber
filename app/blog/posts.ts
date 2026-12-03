@@ -67,62 +67,9 @@ export const posts: Post[] = [
         heading: 'How to Choose a Timber Seasoning Provider in Sri Lanka',
         paragraphs: [
           'Ask three questions of any seasoning facility. First: what final moisture content do you target, and how is it verified? The answer should be a specific figure (12–15% for interior use) checked with calibrated meters and recorded per batch — not "it will be dry." Second: is the kiln schedule matched to the species? Teak, mahogany, and other dense hardwoods need slower schedules than rubberwood or pine; a facility running one schedule for everything will case-harden your hardwood. Third: what happens after seasoning? Seasoned timber left in a humid yard reabsorbs moisture — the facility should store dried timber under cover and treat or dispatch it promptly.',
-          'St. Xavier Timber has been seasoning timber since 1955 at our facility at 1088, Colombo Road, Daluwakotuwa, Kochchikade — on the main Colombo–Negombo road, five minutes south of Negombo town. We operate automated kiln seasoning chambers alongside vacuum pressure impregnation (VPI) and ISPM 15 heat treatment, and we serve the whole island: timber comes to us from every province and returns seasoned, treated, and documented.',
+          'St. Xavier Timber has been seasoning timber since 1955 at our facility at 1088, Colombo Road, Daluwakotuwa, Kochchikade — on the main Colombo–Negombo road, five minutes south of Negombo town. We operate automated kiln seasoning chambers alongside vacuum pressure impregnation (VPI), and we serve the whole island: timber comes to us from every province and returns seasoned, treated, and documented.',
         ],
-        note: 'St. Xavier Timber — timber seasoning, kiln drying, VPI treatment, and ISPM 15 heat treatment in Daluwakotuwa, Kochchikade (Negombo area), Sri Lanka. Est. 1955. Call 031 227 7752 or WhatsApp 071 471 1417 for a seasoning quote, or use the calculator on our website for an instant estimate.',
-      },
-    ],
-  },
-  {
-    slug: 'ispm-15-certification-sri-lanka-exporters-guide',
-    title: 'ISPM 15 Certification in Sri Lanka',
-    description:
-      'How to get wooden packaging ISPM 15 certified in Sri Lanka — the process, the IPPC mark, what customs checks.',
-    date: '2026-07-05',
-    readTime: '6 min read',
-    category: 'Export',
-    tags: ['ISPM 15', 'ISPM 15 Sri Lanka', 'export packaging', 'IPPC mark', 'wooden packaging export', 'heat treatment', 'phytosanitary compliance', 'export compliance Sri Lanka'],
-    sections: [
-      {
-        heading: 'What ISPM 15 Actually Requires',
-        paragraphs: [
-          'ISPM 15 — International Standards for Phytosanitary Measures No. 15 — is the global standard governing wood packaging material in international trade. It exists because untreated wooden pallets, crates, and dunnage have historically been a major pathway for the spread of wood-boring pests between countries. Any solid wood packaging thicker than 6mm that crosses an international border must be treated according to the standard and must carry the IPPC certification mark.',
-          'The standard permits two main treatment methods: heat treatment (HT), in which the core of the wood is raised to a minimum of 56°C and held there for at least 30 minutes, and methyl bromide fumigation (MB), which is being phased out in most markets due to environmental concerns. In Sri Lanka, heat treatment is the standard method, and it is the only method we recommend — HT-marked packaging is accepted everywhere, while MB-marked packaging faces restrictions in the EU and a growing list of other markets.',
-        ],
-      },
-      {
-        heading: 'The IPPC Mark: What It Means and Who Can Apply It',
-        paragraphs: [
-          'The IPPC mark is a standardised stamp applied to certified wood packaging. It contains the IPPC symbol, a two-letter country code (LK for Sri Lanka), a unique registration number identifying the treatment facility, and the treatment code (HT for heat treatment). Customs authorities at destination ports check for this mark — packaging without it, or with an illegible or incomplete mark, is treated as non-compliant.',
-          'Only facilities registered with the National Plant Quarantine Service (NPQS) of Sri Lanka may apply the mark. Registration requires the facility to demonstrate that its treatment process reliably achieves the 56°C/30-minute core temperature requirement, with calibrated monitoring equipment and documented procedures. The registration number in the mark is traceable — if a problem is found at a destination port, the shipment can be traced back to the treating facility.',
-          'This is the critical point for exporters: you cannot heat-treat packaging yourself, and you cannot buy an IPPC stamp. The mark is only valid when applied by a registered facility on wood that facility actually treated.',
-        ],
-      },
-      {
-        heading: 'What Happens When Packaging Is Non-Compliant',
-        paragraphs: [
-          'The consequences of shipping with non-compliant wood packaging depend on the destination country, but the typical outcomes are: the shipment is held at port while the packaging is treated or destroyed at the importer\'s expense; the packaging is rejected and the goods must be re-packed; or in the strictest markets, the entire consignment is refused entry and returned. Australia and New Zealand are known for particularly rigorous enforcement.',
-          'Beyond the direct cost, a rejected shipment damages the relationship between exporter and buyer, and repeated non-compliance can flag an exporter for increased inspection on future shipments. For a relatively small treatment cost per pallet or crate, ISPM 15 compliance is among the cheapest insurance an exporter can buy.',
-        ],
-      },
-      {
-        heading: 'The Certification Process, Step by Step',
-        list: [
-          'Send your wooden packaging — crates, boxes, skids, or loose dunnage — or the timber it will be made from to an IPPC-registered treatment facility.',
-          'The wood is heat treated: loaded into the chamber, brought to 56°C core temperature (verified by probes in the thickest pieces), and held for a minimum of 30 minutes.',
-          'The facility applies the IPPC mark to at least two opposite sides of each item.',
-          'A treatment certificate is issued for the batch, recording the date, treatment parameters, and quantity — keep this with your shipping documents.',
-          'The packaging is ready for export. Note that re-treatment is required if the packaging is repaired with untreated wood at any point.',
-        ],
-      },
-      {
-        heading: 'Common Mistakes That Cost Exporters',
-        paragraphs: [
-          'The most frequent mistake we see is treating packaging as an afterthought — arranging treatment days before a shipment deadline. Heat treatment itself is fast, but chamber scheduling, transport, and marking take time. Build packaging certification into your shipping timeline a week or more ahead.',
-          'The second mistake is repairing certified packaging with uncertified wood. A certified pallet repaired with an untreated board is no longer compliant — the whole unit must be re-treated and re-marked. Destination inspectors specifically look for boards without marks on otherwise marked pallets.',
-          'The third is confusing kiln drying with ISPM 15 heat treatment. They are different processes with different targets: kiln drying targets moisture content and takes days; ISPM 15 heat treatment targets core temperature and takes hours. Kiln-dried wood is not automatically ISPM 15 compliant — the treatment must be run and documented specifically against the ISPM 15 standard by a registered facility.',
-        ],
-        note: 'St. Xavier Timber is IPPC registered with the National Plant Quarantine Service of Sri Lanka. We heat treat wooden packaging to ISPM 15 and issue the IPPC mark and treatment certificate per batch. Contact us on 031 227 7752 or WhatsApp 071 471 1417 to schedule treatment for your next shipment.',
+        note: 'St. Xavier Timber — timber seasoning, kiln drying and VPI treatment in Daluwakotuwa, Kochchikade (Negombo area), Sri Lanka. Est. 1955. Call 031 227 7752 or WhatsApp 071 471 1417 for a seasoning quote, or use the calculator on our website for an instant estimate.',
       },
     ],
   },
@@ -307,7 +254,7 @@ export const posts: Post[] = [
         heading: 'Treatment Documentation Requirements',
         paragraphs: [
           'Most European and Australian buyers require evidence that rubberwood furniture timber has been treated against powder post beetles. The minimum documentation required is typically a treatment certificate from the treating facility confirming the species, the treatment method (kiln drying plus VPI, or kiln drying alone), the treatment date, and the chemical used.',
-          'Some buyers additionally require the treatment to be carried out by a facility that is third-party certified to an international standard — requiring the treating facility to have independent verification of its process. This is a higher bar than simply providing a self-issued certificate. Manufacturers sourcing from St. Xavier Timber can reference our IPPC registration and treatment records as the primary treatment documentation.',
+          'Some buyers additionally require the treatment to be carried out by a facility that is third-party certified to an international standard — requiring the treating facility to have independent verification of its process. This is a higher bar than simply providing a self-issued certificate. Manufacturers sourcing from St. Xavier Timber can reference our batch treatment records as the primary documentation for kiln drying and VPI.',
         ],
       },
       {
@@ -323,7 +270,7 @@ export const posts: Post[] = [
           'Manufacturers who want to access export markets should establish their compliance infrastructure before committing to an export order. This means: confirming the buyer\'s specific MC requirement and ensuring the kiln drying process can reliably achieve it; establishing a treatment supply chain with a certified facility that can provide the required documentation; and verifying that ISPM 15 compliant wooden packaging is available for the shipment.',
           'An export buyer who discovers a compliance problem after the container has shipped faces customs delays, fumigation costs, and potential shipment rejection. Getting the compliance right before the first shipment is far less expensive than dealing with a non-compliant shipment after the fact.',
         ],
-        note: 'St. Xavier Timber provides both VPI treatment for furniture timber and ISPM 15 heat treatment for wooden packaging. We issue treatment certificates in the format required by export buyers and can advise on documentation requirements for specific destination markets. Contact us to discuss your export requirements.',
+        note: 'St. Xavier Timber provides VPI treatment and kiln drying for furniture timber; export packaging needs ISPM 15 heat treatment at an NPQS-registered facility. We issue treatment certificates in the format required by export buyers and can advise on documentation requirements for specific destination markets. Contact us to discuss your export requirements.',
       },
     ],
   },
@@ -3038,72 +2985,6 @@ export const posts: Post[] = [
         paragraphs: [
           'For existing buildings without treated timber, the options are more limited. In-situ borate treatment — where a borate solution is drilled and injected into existing structural members — can extend the life of at-risk timber, but it does not achieve the same penetration or retention as factory VPI treatment. It is a remedial measure, not a substitute for correct specification at construction stage.',
           'The practical advice for existing buildings is to inspect the roof space annually — particularly after the rainy season — and look for mud tubes on masonry surfaces, exit holes with powdery deposits, sagging or soft spots in timber members, and any sign of insect activity. Early detection is the difference between replacing two rafters and replacing the entire roof structure.',
-        ],
-      },
-    ],
-  },
-  {
-    slug: 'what-is-ispm-15-heat-treatment',
-    title: 'What Is ISPM 15 Heat Treatment',
-    description:
-      'ISPM 15 heat treatment for wooden packaging timber, crates and dunnage: what the 56°C standard requires, what the IPPC mark certifies, and how Sri Lankan exporters comply.',
-    date: '2026-05-15',
-    updated: '2026-11-16',
-    sources: [
-      { label: 'IPPC — ISPM 15: Regulation of wood packaging material in international trade', url: 'https://www.ippc.int/en/publications/640/' },
-      { label: 'Department of Agriculture Sri Lanka (home of the National Plant Quarantine Service)', url: 'https://doa.gov.lk/' },
-    ],
-    readTime: '5 min read',
-    category: 'Export & Compliance',
-    tags: ['ISPM 15', 'wooden packaging timber', 'heat treatment', 'IPPC', 'phytosanitary', 'Sri Lanka export'],
-    sections: [
-      {
-        heading: 'What ISPM 15 Actually Is',
-        paragraphs: [
-          'ISPM 15 — the International Standards for Phytosanitary Measures No. 15 — is a global standard developed by the International Plant Protection Convention (IPPC) that governs the treatment of wooden packaging materials used in international trade. In plain terms: if your goods travel in wooden crates, on wooden skids, or are braced with wooden dunnage, that solid wood packaging must be treated and marked to ISPM 15 before they can cross most international borders.',
-          'The standard exists to prevent the spread of invasive insects and plant diseases that can travel undetected inside untreated wood. Bark beetles, pine wood nematodes, and dozens of other organisms have caused billions of dollars in agricultural and forestry damage after hitchhiking across borders in wooden packaging. ISPM 15 is the international response to that threat.',
-        ],
-      },
-      {
-        heading: 'Why It Matters for Sri Lankan Exporters',
-        paragraphs: [
-          "Sri Lanka exports tea, apparel, rubber products, ceramics, and a wide range of manufactured goods — much of it shipped with solid wood packaging. If that wood packaging is not ISPM 15 compliant, destination country customs authorities are legally entitled to refuse entry, fumigate the shipment at the exporter's expense, or destroy the packaging on arrival.",
-          'The practical cost of non-compliance is significant: delayed shipments, demurrage charges, fumigation fees, and — in some cases — the loss of the entire consignment. For exporters working on tight margins with time-sensitive contracts, these are risks that can be eliminated entirely by using ISPM 15 certified packaging.',
-        ],
-      },
-      {
-        heading: 'What the Treatment Involves',
-        paragraphs: [
-          'ISPM 15 permits two approved treatment methods: heat treatment (HT) and methyl bromide fumigation (MB). Heat treatment is the globally preferred method — methyl bromide is being phased out under the Montreal Protocol and is already banned in many destination countries including the EU.',
-          'Heat treatment requires the entire cross-section of the wood to reach a core temperature of 56°C for a minimum of 30 continuous minutes. This temperature kills all life stages of regulated organisms including eggs, larvae, and adults. The treatment must be carried out by an IPPC-registered facility and verified with calibrated temperature probes at the core of the thickest piece in each batch.',
-        ],
-        list: [
-          'Core temperature of 56°C must be sustained for 30 continuous minutes',
-          'Applies to all solid wood packaging material (SWPM) in the shipment',
-          'Treatment must be performed by an IPPC-registered provider',
-          'Wood must be marked with the official IPPC mark post-treatment',
-        ],
-      },
-      {
-        heading: 'What the IPPC Mark Certifies',
-        paragraphs: [
-          'The IPPC mark — sometimes called the "wheat sheaf" symbol — is applied to every piece of treated wood packaging by the registered treatment provider. The mark includes the country code (LK for Sri Lanka), the unique registration number of the treatment facility, and the treatment method code (HT for heat treatment).',
-          'Customs authorities at destination ports are trained to look for this mark. An absent, incorrect, or counterfeit mark triggers the same response as untreated packaging. The mark is your documentation — it proves compliance without requiring additional paperwork at the point of inspection.',
-        ],
-        note: 'St. Xavier Timber is IPPC registered with the National Plant Quarantine Service (NPQS) of Sri Lanka. Every heat-treated consignment leaves our facility with the correct IPPC mark and a full treatment record document.',
-      },
-      {
-        heading: 'Common Mistakes Exporters Make',
-        paragraphs: [
-          'The most common mistake is assuming that wooden packaging bought locally is automatically ISPM 15 compliant. It is not — unless it was made from timber treated by an IPPC-registered facility and correctly marked. Unmarked crates or dunnage from a hardware shop or small workshop are a compliance risk.',
-          'The second mistake is treating ISPM 15 as a one-time formality rather than a per-shipment requirement. Wood packaging must carry a valid mark for every export shipment. Reusing packaging that was treated for a previous shipment is generally acceptable only if the mark remains legible and the wood has not been repaired or modified; a repair with untreated wood voids the treatment.',
-        ],
-      },
-      {
-        heading: 'How St. Xavier Timber Can Help',
-        paragraphs: [
-          'St. Xavier Timber is a timber treatment facility, registered with the National Plant Quarantine Service under the IPPC scheme for heat treatment of wood packaging material. We heat-treat timber that packaging makers and exporters bring to us — sawn packaging timber, crate components, skids and loose dunnage — and issue the IPPC mark and a per-batch treatment record that exporters need for customs clearance.',
-          'We treat timber; we do not manufacture or sell packaging. Bring us your packaging timber or finished wooden packaging with the species, dimensions, quantity and shipping date, and we will schedule the chamber around your deadline. For the full service details, see our ISPM 15 heat treatment page.',
         ],
       },
     ],
