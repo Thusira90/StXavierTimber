@@ -9,10 +9,9 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Timber Treatment & Kiln Drying Guides',
   description:
-    'Expert guides on kiln drying, vacuum pressure impregnation, ISPM 15 heat treatment, and timber treatment for construction, furniture, and export in Sri Lanka.',
+    'Expert guides on kiln drying, vacuum pressure impregnation, and timber treatment for construction, furniture, and export in Sri Lanka.',
   keywords: [
     'kiln drying guide Sri Lanka',
-    'ISPM 15 export guide',
     'VPI timber treatment guide',
     'timber treatment Sri Lanka',
     'wood preservation guide',
@@ -43,7 +42,7 @@ export default function BlogPage() {
             <em>Explained.</em>
           </h1>
           <p className={styles.heroSub}>
-            Practical guides on kiln drying, VPI treatment, ISPM 15 compliance, and choosing
+            Practical guides on kiln drying, VPI treatment, and choosing
             the right treatment for your project — written by the team at St. Xavier Timber.
           </p>
         </div>

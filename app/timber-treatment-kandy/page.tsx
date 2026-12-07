@@ -10,16 +10,14 @@ const BASE = 'https://www.stxaviertimber.com';
 export const metadata: Metadata = {
   title: 'Timber Treatment Kandy',
   description:
-    'Kiln drying, VPI and ISPM 15 heat treatment for Kandy and the Central Province, with island-wide delivery both ways. IPPC registered. Est. 1955.',
+    'Kiln drying and VPI treatment for Kandy and the Central Province, with island-wide delivery both ways. Est. 1955.',
   keywords: [
     'timber treatment Kandy',
     'kiln drying Kandy',
     'VPI treatment Kandy',
-    'ISPM 15 Kandy',
     'wood treatment Kandy',
     'timber drying Kandy Sri Lanka',
     'vacuum pressure impregnation Kandy',
-    'IPPC registered Kandy',
     'timber treatment Sri Lanka delivery Kandy',
     'wood preservation Kandy',
     'construction timber Kandy',
@@ -29,7 +27,7 @@ export const metadata: Metadata = {
     ...OG_BASE,
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'St. Xavier Timber — Kiln Drying & VPI Treatment Sri Lanka' }],
     title: 'Timber Treatment Kandy | St. Xavier Timber',
-    description: 'Kiln drying, VPI and ISPM 15 heat treatment for Kandy and the Central Province, with island-wide delivery both ways. IPPC registered. Est. 1955.',
+    description: 'Kiln drying and VPI treatment for Kandy and the Central Province, with island-wide delivery both ways. Est. 1955.',
     url: `${BASE}/timber-treatment-kandy`,
   },
 };
@@ -39,9 +37,9 @@ const localSchema = {
   '@type': 'Service',
   '@id': `${BASE}/timber-treatment-kandy#service`,
   name: 'Kandy Timber Treatment',
-  description: 'Industrial timber treatment facility serving Kandy and the Central Province. Kiln drying, vacuum pressure impregnation (VPI), and ISPM 15 heat treatment with island-wide delivery. Located in Daluwakotuwa, Kochchikade.',
+  description: 'Industrial timber treatment facility serving Kandy and the Central Province. Kiln drying and vacuum pressure impregnation (VPI) with island-wide delivery. Located in Daluwakotuwa, Kochchikade.',
   url: `${BASE}/timber-treatment-kandy`,
-  serviceType: 'Timber treatment: kiln drying, vacuum pressure impregnation (VPI), ISPM 15 heat treatment',
+  serviceType: 'Timber treatment: kiln drying and vacuum pressure impregnation (VPI)',
   provider: { '@id': BASE },
   areaServed: [
     { '@type': 'City', name: 'Kandy' },
@@ -57,7 +55,6 @@ const localSchema = {
     itemListElement: [
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Kiln Drying', description: 'Industrial automated kiln drying to 12–15% moisture content. Serving Kandy construction companies, furniture manufacturers, and joinery businesses with island-wide delivery.' } },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Vacuum Pressure Impregnation (VPI)', description: 'Deep-penetration borate preservative treatment at 10 bar for pest and fungal protection. 10-year warranty. Delivery to Kandy available.' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'ISPM 15 Heat Treatment', description: 'IPPC registered heat treatment for wooden packaging destined for international export. Serving Kandy businesses with delivery.' } },
     ],
   },
 };
@@ -85,18 +82,6 @@ const SERVICES = [
       'Protects against termites, borers, and fungal decay',
       '10-year warranty against pest contamination',
       'Safe, non-toxic — no heavy metals, arsenic, or solvents',
-    ],
-  },
-  {
-    tag: 'Service 3',
-    name: 'ISPM 15 Heat Treatment',
-    headline: 'IPPC registered export compliance',
-    desc: 'Wooden packaging used in international trade must be ISPM 15 certified to cross borders without risk of rejection or quarantine at the destination port. We are IPPC registered with the National Plant Quarantine Service of Sri Lanka and issue the official IPPC phytosanitary mark on every certified load. Kandy-based tea exporters and manufacturers requiring certified wooden packaging use our service regularly.',
-    details: [
-      'IPPC registered — compliant with international phytosanitary standards',
-      'Core heated to 56°C for a minimum of 30 minutes',
-      'Accepted in 180+ countries for international export',
-      'Treatment certificate issued per shipment',
     ],
   },
 ];
@@ -136,10 +121,10 @@ export default function KandyPage() {
           </h1>
           <p className={styles.heroSub}>
             Sri Lanka's most experienced timber treatment facility, with island-wide delivery to Kandy.
-            Kiln drying, VPI treatment, and ISPM 15 heat treatment. IPPC registered. Est. 1955.
+            Kiln drying and VPI treatment. Est. 1955.
           </p>
           <div className={styles.heroBadges}>
-            {['Island-wide Delivery', 'IPPC Registered', 'Est. 1955', 'Central Province'].map((b) => (
+            {['Island-wide Delivery', 'Est. 1955', 'Central Province'].map((b) => (
               <span key={b} className={styles.badge}>{b}</span>
             ))}
           </div>

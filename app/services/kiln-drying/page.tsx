@@ -11,7 +11,7 @@ const BASE = 'https://www.stxaviertimber.com';
 export const metadata: Metadata = {
   title: 'Kiln Drying & Timber Seasoning Service',
   description:
-    'Kiln drying in Sri Lanka to a verified 12–15% moisture content in 3–12 days. Rubberwood, teak, mahogany, pine and more. IPPC registered. Est. 1955.',
+    'Kiln drying in Sri Lanka to a verified 12–15% moisture content in 3–12 days. Rubberwood, teak, mahogany, pine and more. Est. 1955.',
   keywords: [
     'kiln drying Sri Lanka',
     'kiln drying services',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'St. Xavier Timber — Wood Kiln Drying Service Sri Lanka' }],
     title: 'Kiln Drying & Timber Seasoning Service | St. Xavier Timber',
     description:
-      'Industrial kiln drying and timber seasoning to 12–15% moisture content with a fully automated kiln. IPPC registered, Est. 1955. Island-wide delivery across Sri Lanka.',
+      'Industrial kiln drying and timber seasoning to 12–15% moisture content with a fully automated kiln. Est. 1955. Island-wide delivery across Sri Lanka.',
     url: `${BASE}/services/kiln-drying`,
   },
 };
@@ -50,10 +50,6 @@ const FAQS = [
   {
     q: 'What is the difference between kiln drying and air drying?',
     a: 'Air drying relies on ambient conditions and stalls at 16–19% moisture content in Sri Lanka’s humidity — too wet for interior joinery or export. Kiln drying uses a closed chamber with controlled temperature, humidity, and airflow to reach a stable 12–15% in days rather than months, with far more consistent results across the batch.',
-  },
-  {
-    q: 'Is your kiln drying ISPM 15 compliant for export?',
-    a: 'Yes. Our kiln process is ISPM 15 heat-treatment compliant, and we are IPPC registered with the National Plant Quarantine Service. We issue the required IPPC mark and treatment certificate for wooden packaging, crates, and dunnage destined for international export.',
   },
   {
     q: 'Is kiln drying the same as timber seasoning?',
@@ -76,7 +72,7 @@ const serviceSchema = {
   name: 'Wood Kiln Drying',
   serviceType: 'Timber kiln drying',
   description:
-    'Industrial automated kiln drying of timber to 12–15% moisture content across all species. Reduces warping, cracking, and dimensional instability for construction, furniture, joinery, and export use. ISPM 15 heat-treatment compliant.',
+    'Industrial automated kiln drying of timber to 12–15% moisture content across all species. Reduces warping, cracking, and dimensional instability for construction, furniture, joinery, and export use.',
   url: `${BASE}/services/kiln-drying`,
   areaServed: { '@type': 'Country', name: 'Sri Lanka' },
   provider: {
@@ -133,7 +129,6 @@ const ASPECTS = [
     details: [
       'Local and imported hardwoods and softwoods',
       'Drying time typically 3–12 days by species and thickness',
-      'ISPM 15 heat-treatment compliant for export packaging',
       'Island-wide delivery of treated timber available',
     ],
   },
@@ -157,10 +152,10 @@ export default function KilnDryingPage() {
           <p className={styles.heroSub}>
             Sri Lanka&apos;s most experienced timber treatment facility. Our fully automated kiln uses precision
             temperature and moisture control to bring timber to a stable 12–15% moisture content — reducing warping,
-            cracking, and instability across every species. IPPC registered, ISPM 15 certified, Est. 1955.
+            cracking, and instability across every species. Est. 1955.
           </p>
           <div className={styles.heroBadges}>
-            {['12–15% Moisture', 'Automated Kiln', 'ISPM 15 Compliant', 'Est. 1955'].map((b) => (
+            {['12–15% Moisture', 'Automated Kiln', 'Est. 1955'].map((b) => (
               <span key={b} className={styles.badge}>{b}</span>
             ))}
           </div>

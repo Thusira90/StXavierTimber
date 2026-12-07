@@ -64,6 +64,22 @@ const nextConfig: NextConfig = {
         destination: 'https://www.ceypall.com/wooden-pallets-sri-lanka',
         permanent: true,
       },
+      // ISPM 15 heat treatment / IPPC marking is now CeyPall's (LK-0175), not St Xavier's.
+      {
+        source: '/services/ispm-15-heat-treatment',
+        destination: 'https://www.ceypall.com/ispm-15-certification-sri-lanka',
+        permanent: true,
+      },
+      {
+        source: '/blog/ispm-15-certification-sri-lanka-exporters-guide',
+        destination: 'https://www.ceypall.com/ispm-15-certification-sri-lanka',
+        permanent: true,
+      },
+      {
+        source: '/blog/what-is-ispm-15-heat-treatment',
+        destination: 'https://www.ceypall.com/ispm-15-certification-sri-lanka',
+        permanent: true,
+      },
     ];
   },
 };

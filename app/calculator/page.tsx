@@ -51,8 +51,7 @@ export default function CalculatorPage() {
                 Non-durable species (rubberwood, pine, albizia, eucalyptus) used indoors or under cover need{' '}
                 <Link href="/services/vpi-boron-treatment" className={styles.contactLink}>VPI boron treatment</Link> and{' '}
                 <Link href="/services/kiln-drying" className={styles.contactLink}>kiln drying</Link>. Durable heartwood such as
-                teak usually needs kiln drying only. Export packaging timber needs{' '}
-                <Link href="/services/ispm-15-heat-treatment" className={styles.contactLink}>ISPM 15 heat treatment</Link>.
+                teak usually needs kiln drying only. Export packaging timber also needs ISPM 15 heat treatment at an NPQS-registered facility, which we do not provide.
                 Borate VPI is not suitable for ground contact or timber that is wetted repeatedly.
               </p>
             </div>
