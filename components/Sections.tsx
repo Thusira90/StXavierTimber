@@ -201,7 +201,7 @@ const industries = [
     icon: '🚢',
     name: 'Agricultural Exporters',
     sub: 'Export-ready international shipments',
-    desc: 'Sri Lankan agricultural exporters using wooden packaging or pallets need dry, pest-resistant timber. We kiln-dry and VPI-treat packaging timber with full treatment records.',
+    desc: 'Sri Lankan agricultural exporters using wooden packaging or pallets need dry, pest-resistant timber. We kiln-dry and VPI-treat packaging timber with full treatment records. We do not make pallets or apply ISPM 15 marks — export packaging must be heat-treated and marked by an NPQS-registered facility.',
     details: [
       'Treatment documentation prepared for each export shipment',
       'Works with freight forwarders and shipping agents directly',

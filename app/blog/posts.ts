@@ -261,7 +261,7 @@ export const posts: Post[] = [
       {
         heading: 'Wooden Packaging Requirements: ISPM 15',
         paragraphs: [
-          'Export furniture shipped in wooden crates, on wooden pallets, or secured with wooden dunnage must comply with ISPM 15 — the International Standards for Phytosanitary Measures No. 15. The wooden packaging must be heat-treated to a core temperature of 56°C for 30 continuous minutes by an IPPC-registered facility, and marked with the IPPC mark.',
+          'Export furniture shipped in wooden crates, on wooden pallets, or secured with wooden dunnage must comply with ISPM 15 — the International Standards for Phytosanitary Measures No. 15. The wooden packaging must be heat-treated to a core temperature of 56°C for 30 continuous minutes by an NPQS-registered facility, and marked with the IPPC mark.',
           'This is a separate requirement from the treatment of the furniture timber itself. The furniture timber treatment (VPI for beetle protection) and the packaging treatment (ISPM 15 heat treatment for phytosanitary compliance) are different processes for different purposes. Both are required for export. St. Xavier Timber kiln-dries and VPI-treats the furniture timber; we do not heat-treat or mark wooden packaging, so crates and pallets need a separate NPQS-registered ISPM 15 facility.',
         ],
       },
@@ -867,7 +867,7 @@ export const posts: Post[] = [
       {
         heading: 'Preservation Treatment Requirements',
         paragraphs: [
-          'ICTAD specification CS-02 and the general conditions of the Public Works Department require preservation treatment for structural timber in specific applications. The key requirements are: timber in ground contact must be treated with a preservative system rated for ground contact (CCA or equivalent — not borate treatment, which leaches in ground contact); structural timber in buildings must be treated against termites and decay in accordance with the applicable exposure class; and wooden packaging for export must comply with ISPM 15 (heat treatment from an IPPC-registered facility).',
+          'ICTAD specification CS-02 and the general conditions of the Public Works Department require preservation treatment for structural timber in specific applications. The key requirements are: timber in ground contact must be treated with a preservative system rated for ground contact (CCA or equivalent — not borate treatment, which leaches in ground contact); structural timber in buildings must be treated against termites and decay in accordance with the applicable exposure class; and wooden packaging for export must comply with ISPM 15 (heat treatment from an NPQS-registered facility).',
           'For most above-ground structural applications in Sri Lanka — roof structures, floor joists, door and window frames — VPI treatment with borate preservative satisfies the preservation requirements of the applicable specifications. Batch treatment records from the treating facility provide the documentation evidence for compliance.',
         ],
       },
@@ -1690,7 +1690,7 @@ export const posts: Post[] = [
       {
         heading: 'Pine for Pallet Manufacture',
         paragraphs: [
-          'Pine is also widely used for pallet manufacture in Sri Lanka, both for domestic use and for export. Export pallets require ISPM 15 heat treatment — a separate regulatory treatment from structural VPI — which must be carried out by an IPPC-registered facility. The ISPM 15 HT mark must appear on every pallet used in international shipments.',
+          'Pine is also widely used for pallet manufacture in Sri Lanka, both for domestic use and for export. Export pallets require ISPM 15 heat treatment — a separate regulatory treatment from structural VPI — which must be carried out by an NPQS-registered facility. The ISPM 15 HT mark must appear on every pallet used in international shipments.',
           'Domestic pallets for in-country logistics do not require ISPM 15 treatment but benefit from kiln drying for weight reduction and dimensional stability. Wet or green pallet timber is significantly heavier than dried timber of the same dimensions, which increases shipping and handling costs throughout the supply chain.',
         ],
       },
@@ -3191,6 +3191,7 @@ export const posts: Post[] = [
     description:
       'Kiln drying and VPI solve different problems. This guide explains what each treatment does, when to use them separately, when to combine them.',
     date: '2026-04-01',
+    updated: '2026-12-16',
     readTime: '5 min read',
     category: 'Timber Treatment',
     tags: ['kiln drying', 'VPI', 'timber treatment guide', 'wood preservation', 'timber treatment Sri Lanka'],
@@ -3242,7 +3243,7 @@ export const posts: Post[] = [
         heading: 'What About ISPM 15 Heat Treatment?',
         paragraphs: [
           'ISPM 15 heat treatment is a separate category entirely — it is a regulatory compliance treatment for wooden packaging materials used in international trade, not a structural preservation treatment. The 56°C core temperature requirement for ISPM 15 is effective at killing regulated organisms in wooden packaging, but it is not a substitute for VPI preservation in construction or furniture applications.',
-          'If you are manufacturing export pallets or wooden packaging, you need ISPM 15 heat treatment from an IPPC-registered facility. If you are building with timber, you need kiln drying and/or VPI based on the application requirements above.',
+          'If you are manufacturing export pallets or wooden packaging, you need ISPM 15 heat treatment from an NPQS-registered facility. If you are building with timber, you need kiln drying and/or VPI based on the application requirements above.',
         ],
       },
       {
