@@ -10,11 +10,11 @@ const siteUrl = 'https://www.stxaviertimber.com';
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Timber Treatment Sri Lanka | Kiln Drying & VPI Since 1955',
+    default: 'Wood Drying & Termite Protection for Timber – Sri Lanka',
     template: '%s | St. Xavier Timber',
   },
   description:
-    'Industrial timber treatment in Sri Lanka since 1955 — kiln drying and vacuum pressure impregnation (VPI).',
+    'Timber seasoning in Sri Lanka – kiln drying and VPI treatment for construction, furniture and export.',
   keywords: [
     'kiln drying Sri Lanka',
     'timber seasoning Sri Lanka',
@@ -42,15 +42,15 @@ export const metadata: Metadata = {
   publisher: 'St. Xavier Timber',
   openGraph: {
     ...OG_BASE,
-    title: 'Timber Treatment Sri Lanka | Kiln Drying & VPI | St. Xavier Timber',
+    title: 'Wood Drying & Termite Protection for Timber – Sri Lanka',
     description:
-      'Industrial kiln drying and VPI timber treatment. Est. 1955. Serving construction, furniture, and export industries island-wide.',
+      'Timber seasoning in Sri Lanka – kiln drying and VPI treatment for construction, furniture and export.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Timber Treatment Sri Lanka | Kiln Drying & VPI | St. Xavier Timber',
+    title: 'Wood Drying & Termite Protection for Timber – Sri Lanka',
     description:
-      'Industrial kiln drying and VPI timber treatment. Est. 1955.',
+      'Timber seasoning in Sri Lanka – kiln drying and VPI treatment for construction, furniture and export.',
     images: [OG_IMAGE.url],
   },
   verification: {
