@@ -231,6 +231,7 @@ export const posts: Post[] = [
     description:
       'Sri Lankan furniture manufacturers exporting to Europe, the Middle East, and Southeast Asia face specific requirements from international buyers.',
     date: '2026-07-01',
+    updated: '2026-12-16',
     readTime: '5 min read',
     category: 'Industries',
     tags: ['export furniture Sri Lanka', 'furniture export requirements', 'timber treatment export', 'ISPM 15', 'furniture manufacturing', 'export compliance'],
@@ -261,7 +262,7 @@ export const posts: Post[] = [
         heading: 'Wooden Packaging Requirements: ISPM 15',
         paragraphs: [
           'Export furniture shipped in wooden crates, on wooden pallets, or secured with wooden dunnage must comply with ISPM 15 — the International Standards for Phytosanitary Measures No. 15. The wooden packaging must be heat-treated to a core temperature of 56°C for 30 continuous minutes by an IPPC-registered facility, and marked with the IPPC mark.',
-          'This is a separate requirement from the treatment of the furniture timber itself. The furniture timber treatment (VPI for beetle protection) and the packaging treatment (ISPM 15 heat treatment for phytosanitary compliance) are different processes for different purposes. Both are required for export. St. Xavier Timber\'s IPPC registration covers heat treatment for wooden packaging material as well as VPI treatment for structural and furniture timber.',
+          'This is a separate requirement from the treatment of the furniture timber itself. The furniture timber treatment (VPI for beetle protection) and the packaging treatment (ISPM 15 heat treatment for phytosanitary compliance) are different processes for different purposes. Both are required for export. St. Xavier Timber kiln-dries and VPI-treats the furniture timber; we do not heat-treat or mark wooden packaging, so crates and pallets need a separate NPQS-registered ISPM 15 facility.',
         ],
       },
       {
@@ -621,6 +622,7 @@ export const posts: Post[] = [
     description:
       'The most vulnerable timber elements in any Sri Lankan building are those in direct contact with masonry.',
     date: '2026-07-01',
+    updated: '2026-12-16',
     readTime: '5 min read',
     category: 'Construction',
     tags: ['wall plate timber', 'timber lintel', 'embedded timber', 'timber treatment', 'construction specification', 'structural timber Sri Lanka'],
@@ -636,7 +638,7 @@ export const posts: Post[] = [
         heading: 'Wall Plates',
         paragraphs: [
           'Wall plates are the horizontal timber members resting on top of the masonry wall that carry the roof rafter feet and transfer roof loads to the wall. They are in direct contact with the masonry top surface, are typically enclosed between the top of the wall and the ceiling, and are inaccessible for inspection or maintenance without demolition.',
-          'Treatment specification for wall plates: kiln-dried to 15–18% MC, VPI-treated with borate preservative to confirmed retention, from an IPPC-registered facility. Additionally, a damp-proof course (DPC) membrane — polythene, bituminous felt, or proprietary DPC strip — should be placed between the masonry wall top and the underside of the wall plate. This is not a substitute for timber treatment; it is a complementary measure that reduces the moisture transfer from masonry to timber and extends the service life of even treated timber.',
+          'Treatment specification for wall plates: kiln-dried to 15–18% MC, VPI-treated with borate preservative to confirmed retention, with batch treatment records from the treating facility. Additionally, a damp-proof course (DPC) membrane — polythene, bituminous felt, or proprietary DPC strip — should be placed between the masonry wall top and the underside of the wall plate. This is not a substitute for timber treatment; it is a complementary measure that reduces the moisture transfer from masonry to timber and extends the service life of even treated timber.',
         ],
         list: [
           'Kiln-dried to 15–18% MC before VPI treatment',
@@ -676,6 +678,7 @@ export const posts: Post[] = [
     description:
       'A roof structure is the most valuable timber investment in any building and the most expensive to replace.',
     date: '2026-07-01',
+    updated: '2026-12-16',
     readTime: '6 min read',
     category: 'Construction',
     tags: ['roof timber specification', 'roof structure Sri Lanka', 'timber roof Sri Lanka', 'structural timber', 'construction specification', 'roof rafters'],
@@ -704,7 +707,7 @@ export const posts: Post[] = [
       {
         heading: 'Treatment Specification',
         paragraphs: [
-          'All structural roof timber — rafters, purlins, wall plates, ridge boards, hip and valley boards, ceiling joists, and any timber within 300mm of masonry — should be VPI treated with borate preservative to a minimum retention of 3.0 kg/m³, from an IPPC-registered treatment facility. Treatment records (species, cross-section, pre-treatment MC, VPI cycle log, retention figure, date, facility registration) must be submitted before ceiling installation.',
+          'All structural roof timber — rafters, purlins, wall plates, ridge boards, hip and valley boards, ceiling joists, and any timber within 300mm of masonry — should be VPI treated with borate preservative to a minimum retention of 3.0 kg/m³. Treatment records (species, cross-section, pre-treatment MC, VPI cycle log, retention figure, date, facility registration) must be submitted before ceiling installation.',
           'The specification should additionally require that any timber cut on site after delivery be immediately flood-coated with a concentrated borate solution on all exposed end grain surfaces. This partial protection does not substitute for factory VPI treatment but significantly reduces the vulnerability of site-cut ends.',
         ],
         list: [
@@ -842,6 +845,7 @@ export const posts: Post[] = [
     description:
       'Sri Lankan building regulations set out requirements for structural timber use, fire resistance, and pest protection.',
     date: '2026-07-01',
+    updated: '2026-12-16',
     readTime: '5 min read',
     category: 'Construction',
     tags: ['Sri Lanka building regulations', 'timber building code', 'construction regulations Sri Lanka', 'timber specification', 'ICTAD', 'structural timber compliance'],
@@ -864,7 +868,7 @@ export const posts: Post[] = [
         heading: 'Preservation Treatment Requirements',
         paragraphs: [
           'ICTAD specification CS-02 and the general conditions of the Public Works Department require preservation treatment for structural timber in specific applications. The key requirements are: timber in ground contact must be treated with a preservative system rated for ground contact (CCA or equivalent — not borate treatment, which leaches in ground contact); structural timber in buildings must be treated against termites and decay in accordance with the applicable exposure class; and wooden packaging for export must comply with ISPM 15 (heat treatment from an IPPC-registered facility).',
-          'For most above-ground structural applications in Sri Lanka — roof structures, floor joists, door and window frames — VPI treatment with borate preservative satisfies the preservation requirements of the applicable specifications. Treatment records from an IPPC-registered facility provide the documentation evidence for compliance.',
+          'For most above-ground structural applications in Sri Lanka — roof structures, floor joists, door and window frames — VPI treatment with borate preservative satisfies the preservation requirements of the applicable specifications. Batch treatment records from the treating facility provide the documentation evidence for compliance.',
         ],
       },
       {
@@ -890,6 +894,7 @@ export const posts: Post[] = [
     description:
       'Timber treatment specification is the most cost-effective structural quality control available in Sri Lankan construction.',
     date: '2026-07-01',
+    updated: '2026-12-16',
     readTime: '5 min read',
     category: 'Construction',
     tags: ['timber specification', 'architect specification', 'quantity surveyor', 'treated timber specification', 'construction Sri Lanka', 'schedule of works'],
@@ -918,7 +923,7 @@ export const posts: Post[] = [
         heading: 'Sample Specification Clauses',
         paragraphs: [
           'The following clauses can be adapted for inclusion in a schedule of works or bill of quantities.',
-          '"All structural roof timber including rafters, purlins, ceiling joists, ridge boards, hip and valley boards, and wall plates shall be kiln-dried to 15–18% MC and Vacuum Pressure Impregnated with borate preservative to a minimum retention of 3.0 kg/m³, by an IPPC-registered treatment facility. Batch treatment records shall be submitted to the architect before ceiling installation proceeds."',
+          '"All structural roof timber including rafters, purlins, ceiling joists, ridge boards, hip and valley boards, and wall plates shall be kiln-dried to 15–18% MC and Vacuum Pressure Impregnated with borate preservative to a minimum retention of 3.0 kg/m³. Batch treatment records shall be submitted to the architect before ceiling installation proceeds."',
           '"All door and window frames, sub-frames, and sill members shall be kiln-dried to 12–15% MC and VPI treated with borate preservative to a minimum retention of 2.5 kg/m³. End grain exposed by site cutting shall be flood-coated with concentrated borate solution immediately after cutting. A damp-proof membrane shall be installed between all frame back faces and masonry before fixing."',
         ],
       },
@@ -926,7 +931,7 @@ export const posts: Post[] = [
         heading: 'Compliance Verification and Hold Points',
         paragraphs: [
           'The most important procedural element is the hold point — the stage in the construction programme at which treatment records must be submitted before subsequent work can proceed. Two hold points are essential: treatment records for structural roof timber before ceiling installation, and treatment records for framing and joinery before plastering.',
-          'At each hold point, the contract administrator should verify: the treatment facility name and IPPC registration number, the batch date and timber description, the species and cross-section dimensions, the VPI cycle parameters, and the achieved retention figure. Batches that do not meet the specified retention should not be accepted.',
+          'At each hold point, the contract administrator should verify: the treating facility\'s name and address, the batch date and timber description, the species and cross-section dimensions, the VPI cycle parameters, and the achieved retention figure. Batches that do not meet the specified retention should not be accepted.',
         ],
         note: 'St. Xavier Timber provides standard-format treatment records that include all information required for compliance verification at the hold points described above. We are available to advise architects and quantity surveyors on appropriate specifications for specific applications. Contact us to discuss your project.',
       },
@@ -986,6 +991,7 @@ export const posts: Post[] = [
     description:
       'Accepting a delivery without inspection is the most expensive mistake in timber procurement. This guide gives you a step-by-step process for checking.',
     date: '2026-07-01',
+    updated: '2026-12-16',
     readTime: '5 min read',
     category: 'Timber Treatment',
     tags: ['timber inspection', 'timber quality control', 'timber delivery', 'timber buying Sri Lanka', 'timber grading', 'moisture content check'],
@@ -1000,7 +1006,7 @@ export const posts: Post[] = [
       {
         heading: 'Step 1: Check Documentation Before Inspecting the Timber',
         paragraphs: [
-          'Before touching the timber, verify the documentation. For treated structural timber you need: the treatment batch record (species, cross-section, pre-treatment MC, VPI cycle parameters, retention, treatment date, treating facility name and IPPC registration number). For export pallets, also check ISPM 15 compliance documentation.',
+          'Before touching the timber, verify the documentation. For treated structural timber you need: the treatment batch record (species, cross-section, pre-treatment MC, VPI cycle parameters, retention, treatment date, treating facility name and address). For export pallets, also check ISPM 15 compliance documentation.',
           'If documentation is absent or incomplete, stop. Treatment that is not documented either did not happen or cannot be verified. Request the records from the supplier before proceeding. Accepting without treatment records means you have no basis for a warranty claim if problems emerge later.',
         ],
       },
@@ -1640,6 +1646,7 @@ export const posts: Post[] = [
     description:
       'Pine is Sri Lanka\'s most widely used construction timber — but not all pine is the same. This guide explains the species differences.',
     date: '2026-07-01',
+    updated: '2026-12-16',
     readTime: '5 min read',
     category: 'Timber Treatment',
     tags: ['pine timber Sri Lanka', 'softwood timber', 'construction timber', 'pine treatment', 'radiata pine', 'imported timber Sri Lanka'],
@@ -1675,7 +1682,7 @@ export const posts: Post[] = [
       {
         heading: 'What to Check When Buying Construction Pine',
         paragraphs: [
-          'When buying pine for structural use, check the following: moisture content (should be 15–18% MC for structural applications — ask for measurement records from the supplier), treatment status (VPI-treated with borate preservative from an IPPC-registered facility, with batch records), grade (structural grades have limits on knot size, slope of grain, and other defects that affect strength), and dimensions (check that actual dimensions match nominal — some suppliers sell undersized timber to nominal dimensions).',
+          'When buying pine for structural use, check the following: moisture content (should be 15–18% MC for structural applications — ask for measurement records from the supplier), treatment status (VPI-treated with borate preservative, with batch treatment records from the treating facility), grade (structural grades have limits on knot size, slope of grain, and other defects that affect strength), and dimensions (check that actual dimensions match nominal — some suppliers sell undersized timber to nominal dimensions).',
           'Reject timber that is visibly bowed, twisted, or has deep surface checking. Some degrade is normal in any batch of construction timber, but excessive degrade indicates poor kiln drying practice and may indicate deeper problems (honeycombing, residual stress) that are not visible on the surface.',
         ],
         note: 'St. Xavier Timber processes construction pine — kiln drying to 15–18% MC and VPI treating with borate preservative — and issues full treatment records with every batch. Contact us for pricing and turnaround times on your pine dimensions.',
@@ -2018,6 +2025,7 @@ export const posts: Post[] = [
     description:
       'Coastal and high-humidity locations in Sri Lanka present the most demanding conditions for structural timber.',
     date: '2026-07-01',
+    updated: '2026-12-16',
     readTime: '5 min read',
     category: 'Construction',
     tags: ['coastal timber treatment', 'high humidity timber', 'VPI treatment', 'timber treatment Sri Lanka', 'termite protection', 'timber decay'],
@@ -2046,7 +2054,7 @@ export const posts: Post[] = [
       {
         heading: 'The Minimum Specification for Coastal Structural Timber',
         paragraphs: [
-          'For structural timber in coastal buildings — within approximately 5km of the coast or in areas with consistently high humidity — the minimum specification should be: kiln-dried to 15–18% MC, then VPI-treated with borate preservative to verified deep penetration and retention, with treatment records from an IPPC-registered facility.',
+          'For structural timber in coastal buildings — within approximately 5km of the coast or in areas with consistently high humidity — the minimum specification should be: kiln-dried to 15–18% MC, then VPI-treated with borate preservative to verified deep penetration and retention, with batch treatment records from the treating facility.',
           'For exposed external timber — verandah posts, external cladding, pergola members — the specification should additionally include a high-build primer and top coat immediately after treatment. VPI treatment provides resistance against biological attack; the surface coating provides resistance against moisture absorption and UV degradation. Both are required for full protection of exposed external timber in coastal conditions.',
           'Timber in direct contact with masonry in coastal buildings — wall plates, embedded beams, any timber touching concrete or brickwork — should be isolated from the masonry with a damp-proof course membrane wherever possible. Even fully VPI-treated timber will eventually deteriorate if it is continuously exposed to moisture wicking from saturated masonry.',
         ],
@@ -2074,6 +2082,7 @@ export const posts: Post[] = [
     description:
       'Door and window frames are among the most termite-vulnerable elements in any building — and among the most expensive to replace.',
     date: '2026-07-01',
+    updated: '2026-12-16',
     readTime: '4 min read',
     category: 'Construction',
     tags: ['door frame treatment', 'window frame treatment', 'VPI treatment', 'termite protection', 'timber joinery', 'construction timber Sri Lanka'],
@@ -2104,7 +2113,7 @@ export const posts: Post[] = [
           'Treat before final cutting and assembly to protect end grain',
           'Flood-coat any site cuts with concentrated borate solution immediately after cutting',
           'Isolate frame back face from masonry with damp-proof membrane',
-          'Specify treatment records from an IPPC-registered facility for compliance documentation',
+          'Specify batch treatment records from the treating facility for compliance documentation',
         ],
       },
       {
@@ -2238,6 +2247,7 @@ export const posts: Post[] = [
     description:
       'Getting the timber treatment specification right at the design stage is the most cost-effective way to ensure long-term structural performance.',
     date: '2026-07-01',
+    updated: '2026-12-16',
     readTime: '5 min read',
     category: 'Construction',
     tags: ['timber specification', 'VPI treatment', 'construction specification', 'architects Sri Lanka', 'timber treatment', 'quantity surveyor'],
@@ -2252,7 +2262,7 @@ export const posts: Post[] = [
       {
         heading: 'What a Complete Timber Treatment Specification Covers',
         paragraphs: [
-          'A complete specification for structural timber treatment should cover: the elements to be treated (with no ambiguity about what is included and what is excluded), the treatment method (VPI with borate preservative — not surface application), the minimum retention level required for the application and exposure class, the requirement for kiln drying to a specified MC before VPI treatment, the requirement for treatment by an IPPC-registered facility, and the documentation required for compliance verification.',
+          'A complete specification for structural timber treatment should cover: the elements to be treated (with no ambiguity about what is included and what is excluded), the treatment method (VPI with borate preservative — not surface application), the minimum retention level required for the application and exposure class, the requirement for kiln drying to a specified MC before VPI treatment, and the documentation required for compliance verification.',
           'Elements that are frequently omitted and should always be included: door and window sub-frames (not just the visible frame), timber embedded in or within 300mm of masonry, any timber at or near floor level in the roof space, and any structural timber in contact with concrete.',
         ],
         list: [
@@ -2260,7 +2270,6 @@ export const posts: Post[] = [
           'Specify VPI with borate preservative — not surface treatment',
           'State the minimum retention level (typically 2.5–4.0 kg/m³ for above-ground interior use)',
           'Require kiln drying to 15–18% MC before VPI',
-          'Require treatment by an IPPC-registered facility',
           'Require batch treatment records submitted before plastering or concealment',
         ],
       },
@@ -2268,7 +2277,7 @@ export const posts: Post[] = [
         heading: 'Documentation to Require Before Concealment',
         paragraphs: [
           'The most important procedural requirement is to withhold approval for plastering, ceiling board installation, and any other finishes that conceal structural timber until treatment records have been submitted and verified. Once the timber is hidden, it cannot be inspected without destructive investigation — and if the treatment was not done correctly, there is no practical remedy short of opening up the finishes.',
-          'The treatment record should confirm: the name and IPPC registration number of the treatment facility, the date of treatment, the timber species and cross-section dimensions, the pre-treatment moisture content, the VPI cycle parameters (vacuum level and duration, pressure level and duration), the preservative concentration, and the calculated retention figure. A reputable facility will provide all of this as a standard document.',
+          'The treatment record should confirm: the name and address of the treating facility, the date of treatment, the timber species and cross-section dimensions, the pre-treatment moisture content, the VPI cycle parameters (vacuum level and duration, pressure level and duration), the preservative concentration, and the calculated retention figure. A reputable facility will provide all of this as a standard document.',
         ],
       },
       {
@@ -2282,7 +2291,7 @@ export const posts: Post[] = [
       {
         heading: 'Sample Specification Clause',
         paragraphs: [
-          'The following clause can be adapted for inclusion in a schedule of works: "All structural timber — including roof rafters, purlins, ceiling joists, wall plates, floor joists, door and window frames and sub-frames, and all timber within 300mm of masonry — shall be kiln-dried to 15–18% MC and Vacuum Pressure Impregnated with borate preservative to a minimum retention of 3.0 kg/m³, carried out by an IPPC-registered treatment facility. Treatment batch records confirming species, cross-section, pre-treatment moisture content, VPI cycle parameters, and achieved retention shall be submitted to the architect or project manager before any concealing finishes are applied."',
+          'The following clause can be adapted for inclusion in a schedule of works: "All structural timber — including roof rafters, purlins, ceiling joists, wall plates, floor joists, door and window frames and sub-frames, and all timber within 300mm of masonry — shall be kiln-dried to 15–18% MC and Vacuum Pressure Impregnated with borate preservative to a minimum retention of 3.0 kg/m³. Treatment batch records confirming species, cross-section, pre-treatment moisture content, VPI cycle parameters, and achieved retention shall be submitted to the architect or project manager before any concealing finishes are applied."',
         ],
         note: 'St. Xavier Timber provides VPI treatment with borate preservative and issues full batch records for every order. We work with architects, quantity surveyors, and main contractors across Sri Lanka and can turn most orders around in 3–5 working days. Contact us to discuss your project timeline and treatment requirements.',
       },
@@ -2919,6 +2928,7 @@ export const posts: Post[] = [
     description:
       'Termite damage to roof structures is one of the most expensive building failures in Sri Lanka — and almost entirely preventable.',
     date: '2026-06-30',
+    updated: '2026-12-16',
     readTime: '5 min read',
     category: 'Construction',
     tags: ['termite treatment', 'roof timber', 'VPI treatment', 'construction timber Sri Lanka', 'timber treatment', 'termite protection Sri Lanka'],
@@ -2968,12 +2978,12 @@ export const posts: Post[] = [
       {
         heading: 'How to Specify Treated Timber for Roof Structures',
         paragraphs: [
-          'For new construction, the specification should require all structural timber — rafters, purlins, wall plates, ridge boards, and any timber in contact with or within 300mm of masonry — to be VPI-treated with borate preservative to a confirmed retention level, supplied by an IPPC-registered treatment facility. The treatment provider should supply batch records confirming the treatment cycle, pressure, chemical concentration, and timber species and dimensions processed.',
+          'For new construction, the specification should require all structural timber — rafters, purlins, wall plates, ridge boards, and any timber in contact with or within 300mm of masonry — to be VPI-treated with borate preservative to a confirmed retention level. The treatment provider should supply batch records confirming the treatment cycle, pressure, chemical concentration, and timber species and dimensions processed.',
           'Kiln drying prior to VPI treatment significantly improves treatment effectiveness. Dry timber absorbs the preservative solution more uniformly and achieves higher retention levels than green or partially dried timber. For roof structural timber, the correct specification is: kiln-dried to 15–18% MC, then VPI-treated with borate preservative — in that sequence, under one roof where possible to avoid re-wetting between processes.',
         ],
         list: [
           'Specify VPI treatment with borate preservative for all structural roof members',
-          'Require batch treatment records from an IPPC-registered facility',
+          'Require batch treatment records from the treating facility',
           'Kiln dry to 15–18% MC before VPI for best penetration and retention',
           'Include all timber within 300mm of masonry in the treatment specification',
           'Re-treat any timber cut on site — exposed end grain loses the protection',
