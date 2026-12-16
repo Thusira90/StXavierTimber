@@ -7,7 +7,7 @@ const BASE = 'https://www.stxaviertimber.com';
 const staticRoutes: MetadataRoute.Sitemap = [
   {
     url: BASE,
-    lastModified: new Date('2026-11-16'),
+    lastModified: new Date('2026-12-16'),
     changeFrequency: 'monthly',
     priority: 1,
   },
