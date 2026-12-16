@@ -168,7 +168,7 @@ export default function KandyPage() {
         <div className={styles.servicesInner}>
           <div className={styles.sectionHeader}>
             <span className={styles.sectionEyebrow}>What We Offer</span>
-            <h2 className={styles.sectionH2}>Three Treatment Services Under One Roof</h2>
+            <h2 className={styles.sectionH2}>Two Treatment Services Under One Roof</h2>
           </div>
           <div className={styles.servicesList}>
             {SERVICES.map((s) => (

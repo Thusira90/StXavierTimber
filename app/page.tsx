@@ -24,7 +24,7 @@ const faqSchema = {
     {
       '@type': 'Question',
       name: 'How long does the kiln drying process take?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Drying time depends on species, thickness, and initial moisture level. Thin softwood boards can be completed in 3–5 days; dense hardwoods such as Teak or Mahogany may require 8–15 days.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'Drying time depends on species, thickness, and initial moisture level — typically 3–12 days. Thin softwood boards can be done in 3–5 days; dense hardwoods such as Teak or Mahogany take towards the top of that range. We can give you a firm timeline once we assess your load.' },
     },
     {
       '@type': 'Question',

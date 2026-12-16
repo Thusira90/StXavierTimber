@@ -201,7 +201,7 @@ const industries = [
     icon: '🚢',
     name: 'Agricultural Exporters',
     sub: 'Export-ready international shipments',
-    desc: 'Sri Lankan agricultural exporters using wooden packaging or pallets need dry, pest-resistant timber. We kiln-dry and VPI-treat packaging timber with full treatment records.',
+    desc: 'Sri Lankan agricultural exporters using wooden packaging or pallets need dry, pest-resistant timber. We kiln-dry and VPI-treat packaging timber with full treatment records. We do not make pallets or apply ISPM 15 marks — export packaging must be heat-treated and marked by an NPQS-registered facility.',
     details: [
       'Treatment documentation prepared for each export shipment',
       'Works with freight forwarders and shipping agents directly',
@@ -324,7 +324,7 @@ const faqs = [
   },
   {
     q: 'How long does the kiln drying process take?',
-    a: 'Drying time depends on species, thickness, and initial moisture level. Thin softwood boards can be completed in 3–5 days; dense hardwoods such as Teak or Mahogany may require 8–15 days. We can give you a firm timeline once we assess your load.',
+    a: 'Drying time depends on species, thickness, and initial moisture level — typically 3–12 days. Thin softwood boards can be done in 3–5 days; dense hardwoods such as Teak or Mahogany take towards the top of that range. We can give you a firm timeline once we assess your load.',
   },
   {
     q: 'What is Vacuum Pressure Impregnation (VPI) and how does it work?',
